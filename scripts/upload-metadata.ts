@@ -17,7 +17,7 @@ import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
 import { irysUploader } from "@metaplex-foundation/umi-uploader-irys";
 import { fromWeb3JsKeypair } from "@metaplex-foundation/umi-web3js-adapters";
 import { Keypair, LAMPORTS_PER_SOL, SystemProgram } from "@solana/web3.js";
-import { itemNumber } from "../src/club.js";
+import { clubNumbers } from "../src/club.js";
 import { cli, confirmMainnet, loadConfig, need, needNumber, writeDeployment } from "../src/config.js";
 import { getConnection, rpcUrl } from "../src/connection.js";
 import { loadKeypair, openSigners, saveKeypair, sendTx } from "../src/ledger.js";
@@ -29,7 +29,7 @@ if (host !== "site" && host !== "irys") throw new Error("Pass --host site or --h
 const config = loadConfig(args.cluster);
 const size = needNumber(config, "club.size");
 const prefix = need<string>(config, "club.itemPrefix");
-const numbers = Array.from({ length: size }, (_, i) => itemNumber(i, size));
+const numbers = clubNumbers({ size, retired: config.club.retired });
 
 // what is on disk. club/art/ holds the real cats; --art-dir club/placeholder is the devnet stand-in.
 const art = String(args.flags["art-dir"] ?? "club/art").replace(/\/$/, "");

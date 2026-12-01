@@ -68,6 +68,8 @@ claim fees           FEES claims trading fees, before and after graduation.
 
 ```
 100 cats           Metaplex Core assets, sold by a Core Candy Machine. 100, never more.
+numbers            001 to 102, without 033 and 073. Those two were bought on the testnet as tests
+                   and are not sold; 101 and 102 take their places.
 one price          the same for all 100, in ALOOF. Set after launch.
 no rarity          every cat is its own art. No traits, no tiers, no ranks in the metadata.
 which cat          the Candy Machine hands out the next one at random. No picking.
@@ -95,7 +97,9 @@ no trading info. That means no heads-up on dev-bag sales and no early calls on f
  7  club: collection, Candy Machine, 100 cats inserted and read back, no attributes                 done
       opened at 1,000 ALOOF; ALOOF #033 bought by the second wallet; 1,000 ALOOF burned
       (supply 1,000,000,000 → 999,999,000); second buy refused: AllowedMintLimitReached            done
-      the same buy through the site with a browser wallet                                            pending
+      the same buy through the site's own button, in a browser, with a signing test wallet:
+      ALOOF #073 in 1.2 s, 1,000 ALOOF burned, seat shown on /seat (the cat was burned afterwards)  done
+      the same with Phantom on a phone                                                               pending
  8  insider chat: the holdings lookup and verify logic let the cat's wallet in                       done
       end to end through Telegram on the deployed site; cat moved → removed                          pending
  9  past the 1 SOL threshold → DAMM v2; FEES' position 100% permanently locked;

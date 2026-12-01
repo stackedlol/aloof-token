@@ -97,3 +97,14 @@ export function paymentMode(config: Json): "burn" | "pay" {
 
 /** "001" … "100": the part of each cat's name after the prefix. */
 export const itemNumber = (index: number, size: number) => String(index + 1).padStart(String(size).length, "0");
+
+/**
+ * The cats the Candy Machine sells, as their numbers: club.size of them, counted from 001, passing over the
+ * retired ones (club.retired: seats used as tests on the testnet). 100 with 033 and 073 retired is 001 … 102.
+ */
+export function clubNumbers(club: { size: number; retired?: number[] }): string[] {
+  const retired = new Set(club.retired ?? []);
+  const numbers: string[] = [];
+  for (let n = 1; numbers.length < club.size; n++) if (!retired.has(n)) numbers.push(String(n).padStart(3, "0"));
+  return numbers;
+}

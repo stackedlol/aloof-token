@@ -6,10 +6,10 @@ Everything the listings ask for. Not minted yet. The contract address is already
 
 | File | For |
 |---|---|
-| `aloof-1024.png` | master logo: white cat, blue square |
+| `aloof-1024.png` | profile picture: the white cat on the blue square, with its pixel shades (one still frame of the live cat on the site) |
 | `aloof-512.png`, `aloof-256.png`, `aloof-200.png` | DEX Screener icon (square), CoinGecko (200×200), token lists |
 | `aloof-128.png`, `aloof-64.png`, `aloof-32.png` | explorers and small slots |
-| `dexscreener-banner-1500x500.png` | DEX Screener header (3:1) |
+| `dexscreener-banner-1500x500.png` | DEX Screener header (3:1): all 100 cats for sale in a grid, the name in the middle |
 | `dexscreener-banner-3000x1000.png` | the same at 2× |
 | `../aloof.svg` | the vector source |
 
