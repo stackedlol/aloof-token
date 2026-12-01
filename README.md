@@ -19,7 +19,7 @@ Only that address is ALOOF. Anything else is a copy. [all addresses](deployments
 **Where every token is**
 
 ```
-TODO(andrew) ALOOF   minted once, by Meteora's program, when the pool is created (proposed: 1,000,000,000)
+1,000,000,000 ALOOF   minted once, by Meteora's program, when the pool is created
 
   dev bag     TODO(andrew)%   bought by DEV in the launch transaction, the first trade, at the 1% fee
   curve       the rest        for sale on the bonding curve, from the starting market cap up

@@ -8,8 +8,8 @@
     "image": "assets/aloof.png",
     "_image": "the ALOOF logo (basecat v3: white cat, straight edges, blue square). Source: assets/aloof.svg. Token and collection image.",
     "decimals": 6,
-    "totalSupply": "TODO(andrew)",
-    "_totalSupply": "proposed 1000000000, fixed",
+    "totalSupply": 1000000000,
+    "_totalSupply": "1 billion, fixed. Set by Andrew on 2026-12-01.",
     "type": "spl",
     "updateAuthority": "immutable"
   },
