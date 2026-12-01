@@ -1,6 +1,6 @@
 {
   "host": "site",
-  "artDir": "club/placeholder",
+  "artDir": "club/art",
   "collectionUri": "https://aloof.site/club/collection.json",
   "prefixName": "ALOOF #",
   "prefixUri": "https://aloof.site/club/",

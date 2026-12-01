@@ -1,0 +1,602 @@
+[
+ {
+  "n": "001",
+  "sheet": "20 · Royal · Stars",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "002",
+  "sheet": "08 · Pocket · Blocks",
+  "step": 15,
+  "pose": 0
+ },
+ {
+  "n": "003",
+  "sheet": "11 · Gilt · Burst",
+  "step": 14,
+  "pose": 1
+ },
+ {
+  "n": "004",
+  "sheet": "38 · Calico · Patches",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "005",
+  "sheet": "03 · Mint · Twill",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "006",
+  "sheet": "53 · Stained · Glass",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "007",
+  "sheet": "25 · Peach · Bloom",
+  "step": 15,
+  "pose": 0
+ },
+ {
+  "n": "008",
+  "sheet": "12 · Lavender · Argyle",
+  "step": 14,
+  "pose": 2
+ },
+ {
+  "n": "009",
+  "sheet": "50 · Blaze · Fire",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "010",
+  "sheet": "35 · Print · Scanline",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "011",
+  "sheet": "45 · Signal · Static",
+  "step": 15,
+  "pose": 0
+ },
+ {
+  "n": "012",
+  "sheet": "29 · Prism · Barcode",
+  "step": 12,
+  "pose": 1
+ },
+ {
+  "n": "013",
+  "sheet": "30 · Holo · Foil",
+  "step": 15,
+  "pose": 0
+ },
+ {
+  "n": "014",
+  "sheet": "56 · Op · Illusion",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "015",
+  "sheet": "58 · Daylight · Sky",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "016",
+  "sheet": "43 · Classic · 1-bit",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "017",
+  "sheet": "10 · Mono · Pinstripe",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "018",
+  "sheet": "14 · Arctic · Chevron",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "019",
+  "sheet": "25 · Peach · Bloom",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "020",
+  "sheet": "24 · Forest · Scales",
+  "step": 15,
+  "pose": 0
+ },
+ {
+  "n": "021",
+  "sheet": "42 · Cycle · Palette",
+  "step": 14,
+  "pose": 1
+ },
+ {
+  "n": "022",
+  "sheet": "21 · Plan · Plus",
+  "step": 15,
+  "pose": 2
+ },
+ {
+  "n": "023",
+  "sheet": "52 · Sign · Neon",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "024",
+  "sheet": "31 · Laser · Glow",
+  "step": 15,
+  "pose": 1
+ },
+ {
+  "n": "025",
+  "sheet": "09 · Riso · Grain",
+  "step": 13,
+  "pose": 0
+ },
+ {
+  "n": "026",
+  "sheet": "23 · Vapor · Glitch",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "027",
+  "sheet": "53 · Stained · Glass",
+  "step": 15,
+  "pose": 1
+ },
+ {
+  "n": "028",
+  "sheet": "48 · Disco · Mirrorball",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "029",
+  "sheet": "15 · Candy · Weave",
+  "step": 12,
+  "pose": 1
+ },
+ {
+  "n": "030",
+  "sheet": "21 · Plan · Plus",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "031",
+  "sheet": "39 · Tiger · Stripes",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "032",
+  "sheet": "60 · Aqua · Underwater",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "033",
+  "sheet": "05 · Sunset · Scan",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "034",
+  "sheet": "36 · Melt · Drip",
+  "step": 15,
+  "pose": 0
+ },
+ {
+  "n": "035",
+  "sheet": "03 · Mint · Twill",
+  "step": 15,
+  "pose": 2
+ },
+ {
+  "n": "036",
+  "sheet": "40 · Blizzard · Snow",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "037",
+  "sheet": "58 · Daylight · Sky",
+  "step": 12,
+  "pose": 2
+ },
+ {
+  "n": "038",
+  "sheet": "40 · Blizzard · Snow",
+  "step": 12,
+  "pose": 0
+ },
+ {
+  "n": "039",
+  "sheet": "44 · Miami · Sun",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "040",
+  "sheet": "51 · Ghost · Appear",
+  "step": 15,
+  "pose": 0
+ },
+ {
+  "n": "041",
+  "sheet": "01 · Base · Halftone",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "042",
+  "sheet": "33 · Anaglyph · 3D",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "043",
+  "sheet": "51 · Ghost · Appear",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "044",
+  "sheet": "55 · Donut · Sprinkles",
+  "step": 14,
+  "pose": 0
+ },
+ {
+  "n": "045",
+  "sheet": "22 · News · Bayer",
+  "step": 14,
+  "pose": 1
+ },
+ {
+  "n": "046",
+  "sheet": "55 · Donut · Sprinkles",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "047",
+  "sheet": "19 · Tang · Polka",
+  "step": 13,
+  "pose": 1
+ },
+ {
+  "n": "048",
+  "sheet": "15 · Candy · Weave",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "049",
+  "sheet": "27 · Tartan · Plaid",
+  "step": 14,
+  "pose": 1
+ },
+ {
+  "n": "050",
+  "sheet": "07 · Neon · Grid",
+  "step": 12,
+  "pose": 1
+ },
+ {
+  "n": "051",
+  "sheet": "59 · Moon · Rise",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "052",
+  "sheet": "27 · Tartan · Plaid",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "053",
+  "sheet": "12 · Lavender · Argyle",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "054",
+  "sheet": "41 · Spectrum · Hue",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "055",
+  "sheet": "57 · Block · Extrude",
+  "step": 13,
+  "pose": 0
+ },
+ {
+  "n": "056",
+  "sheet": "04 · Sakura · Rings",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "057",
+  "sheet": "19 · Tang · Polka",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "058",
+  "sheet": "22 · News · Bayer",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "059",
+  "sheet": "42 · Cycle · Palette",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "060",
+  "sheet": "57 · Block · Extrude",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "061",
+  "sheet": "17 · Matrix · Rain",
+  "step": 15,
+  "pose": 0
+ },
+ {
+  "n": "062",
+  "sheet": "08 · Pocket · Blocks",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "063",
+  "sheet": "28 · Graphite · Maze",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "064",
+  "sheet": "37 · Topo · Contour",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "065",
+  "sheet": "13 · Clay · Brick",
+  "step": 13,
+  "pose": 1
+ },
+ {
+  "n": "066",
+  "sheet": "56 · Op · Illusion",
+  "step": 13,
+  "pose": 2
+ },
+ {
+  "n": "067",
+  "sheet": "29 · Prism · Barcode",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "068",
+  "sheet": "50 · Blaze · Fire",
+  "step": 14,
+  "pose": 1
+ },
+ {
+  "n": "069",
+  "sheet": "02 · Chalk · Crosshatch",
+  "step": 14,
+  "pose": 0
+ },
+ {
+  "n": "070",
+  "sheet": "24 · Forest · Scales",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "071",
+  "sheet": "37 · Topo · Contour",
+  "step": 15,
+  "pose": 1
+ },
+ {
+  "n": "072",
+  "sheet": "02 · Chalk · Crosshatch",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "073",
+  "sheet": "09 · Riso · Grain",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "074",
+  "sheet": "20 · Royal · Stars",
+  "step": 14,
+  "pose": 1
+ },
+ {
+  "n": "075",
+  "sheet": "59 · Moon · Rise",
+  "step": 15,
+  "pose": 0
+ },
+ {
+  "n": "076",
+  "sheet": "04 · Sakura · Rings",
+  "step": 14,
+  "pose": 0
+ },
+ {
+  "n": "077",
+  "sheet": "26 · Thermal · Spiral",
+  "step": 12,
+  "pose": 0
+ },
+ {
+  "n": "078",
+  "sheet": "11 · Gilt · Burst",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "079",
+  "sheet": "38 · Calico · Patches",
+  "step": 15,
+  "pose": 1
+ },
+ {
+  "n": "080",
+  "sheet": "46 · Emerge · Surface",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "081",
+  "sheet": "26 · Thermal · Spiral",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "082",
+  "sheet": "30 · Holo · Foil",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "083",
+  "sheet": "18 · Gum · Bubbles",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "084",
+  "sheet": "06 · Ocean · Waves",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "085",
+  "sheet": "16 · Ember · Rise",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "086",
+  "sheet": "36 · Melt · Drip",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "087",
+  "sheet": "17 · Matrix · Rain",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "088",
+  "sheet": "31 · Laser · Glow",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "089",
+  "sheet": "32 · Sticker · Die-cut",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "090",
+  "sheet": "34 · Resolve · Pixels",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "091",
+  "sheet": "48 · Disco · Mirrorball",
+  "step": 14,
+  "pose": 0
+ },
+ {
+  "n": "092",
+  "sheet": "13 · Clay · Brick",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "093",
+  "sheet": "33 · Anaglyph · 3D",
+  "step": 15,
+  "pose": 0
+ },
+ {
+  "n": "094",
+  "sheet": "47 · Mesh · Wireframe",
+  "step": 16,
+  "pose": 0
+ },
+ {
+  "n": "095",
+  "sheet": "54 · Chrome · Mirror",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "096",
+  "sheet": "49 · Assemble · Dust",
+  "step": 16,
+  "pose": 1
+ },
+ {
+  "n": "097",
+  "sheet": "14 · Arctic · Chevron",
+  "step": 13,
+  "pose": 2
+ },
+ {
+  "n": "098",
+  "sheet": "45 · Signal · Static",
+  "step": 16,
+  "pose": 2
+ },
+ {
+  "n": "099",
+  "sheet": "47 · Mesh · Wireframe",
+  "step": 13,
+  "pose": 2
+ },
+ {
+  "n": "100",
+  "sheet": "07 · Neon · Grid",
+  "step": 16,
+  "pose": 2
+ }
+]
