@@ -27,7 +27,7 @@ Everything the listings ask for. Not minted yet: the contract address is filled 
 | Liquidity | 100% of the LP permanently locked after graduation |
 | Website | https://aloof.site |
 | Tokenomics | https://aloof.site/tokenomics |
-| X | TODO(andrew) |
+| X | https://x.com/hajtrade |
 | Telegram | TODO(andrew): the public ALOOF channel (the insiders group is private) |
 | Discord | https://discord.gg/YmtCdKkkfm (the Haj Discord) |
 | Source | https://github.com/stackedlol/aloof-token |

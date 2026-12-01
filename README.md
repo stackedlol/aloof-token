@@ -32,7 +32,6 @@ Only that address is ALOOF. Anything else is a copy. [all addresses](deployments
 
 ```
 fee(t) = 50% × (1 − 4.25%)^(t / 10 s)     for the first 900 s after the pool opens, then 1%
-                                          (900 s is proposed, TODO(andrew))
 
    0 s  50.0%     90 s  33.8%     225 s  19.2%     450 s  7.1%     675 s  2.7%     900 s  1.0%
 ```
@@ -69,11 +68,11 @@ claim fees           FEES claims trading fees, before and after graduation.
 
 ```
 100 cats           Metaplex Core assets, sold by a Core Candy Machine. 100, never more.
-one price          TODO(andrew) ALOOF, the same for all 100. Set after launch.
+one price          the same for all 100, in ALOOF. Set after launch.
 no rarity          every cat is its own art. No traits, no tiers, no ranks in the metadata.
 which cat          the Candy Machine hands out the next one at random. No picking.
 one per wallet     mint limit 1.
-payment            TODO(andrew): burn (the ALOOF is destroyed) or pay (it goes to FEES).
+payment            burn: the ALOOF spent on a cat is destroyed.
 ```
 
 A cat is the membership card for the insider chat, a private channel in the Haj Discord. Run `/verify` in

@@ -18,8 +18,8 @@
     "mode": "exponential",
     "startingFeeBps": 5000,
     "endingFeeBps": 100,
-    "decaySeconds": "TODO(andrew)",
-    "_decaySeconds": "proposed 900. $HAJ's 90 s was too short.",
+    "decaySeconds": 900,
+    "_decaySeconds": "15 minutes. $HAJ's 90 s was too short. Recommended and set on 2026-12-01; Andrew confirms at launch.",
     "periods": 90,
     "_periods": "steps in the decay. 90 steps over 900 s = the fee drops every 10 s.",
     "dynamicFee": true,
@@ -31,8 +31,9 @@
   },
 
   "curve": {
-    "initialMarketCapSol": "TODO(andrew)",
-    "migrationMarketCapSol": "TODO(andrew)",
+    "initialMarketCapSol": 30,
+    "migrationMarketCapSol": 400,
+    "_recommended": "30 → 400 SOL is the shape Solana traders already know: about 85 SOL raised before graduation. Recommended and set on 2026-12-01; Andrew confirms at launch.",
     "_note": "Market caps are in SOL, not dollars. The SOL raised before graduation (the migration quote threshold) follows from these two numbers and the supply; create-config prints it before signing. It is not a third free choice."
   },
 
@@ -66,17 +67,18 @@
     "symbol": "ALOOFC",
     "size": 100,
     "itemPrefix": "ALOOF #",
-    "payment": "TODO(andrew)",
+    "payment": "burn",
     "_payment": "\"burn\" (ALOOF spent on a cat is destroyed) or \"pay\" (it goes to FEES).",
-    "priceAloof": "TODO(andrew)",
+    "priceAloof": 250000,
+    "_priceAloof": "250,000 ALOOF per cat = 2.5% of supply burned if all 100 sell. A proposal: set for real after launch with club-price, once the market price is known.",
     "mintLimit": 1,
     "sequential": false
   },
 
   "site": {
     "url": "https://aloof.site",
-    "tagline": "TODO(andrew)",
-    "hypothesis": "TODO(andrew)"
+    "tagline": "unfazed and lowkey...",
+    "hypothesis": "unfazed and lowkey..."
   },
 
   "tx": {
