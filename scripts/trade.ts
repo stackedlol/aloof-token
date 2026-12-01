@@ -6,8 +6,9 @@
  *   npm run trade -- --sell all          sell the trader's whole balance (or --sell 1000)
  */
 import { appendFileSync, existsSync } from "node:fs";
-import { SwapMode, getCurrentPoint } from "@meteora-ag/dynamic-bonding-curve-sdk";
-import { getAssociatedTokenAddressSync } from "@solana/spl-token";
+import { CpAmm, getTokenProgram } from "@meteora-ag/cp-amm-sdk";
+import { DAMM_V2_MIGRATION_FEE_ADDRESS, SwapMode, deriveDammV2PoolAddress, getCurrentPoint } from "@meteora-ag/dynamic-bonding-curve-sdk";
+import { NATIVE_MINT, getAssociatedTokenAddressSync } from "@solana/spl-token";
 import { LAMPORTS_PER_SOL, PublicKey } from "@solana/web3.js";
 import BN from "bn.js";
 import { cli, loadConfig, needDeployed, readDeployment } from "../src/config.js";
@@ -35,6 +36,44 @@ const decimals = poolConfig.tokenDecimal;
 const selling = Boolean(args.flags.sell);
 const ata = getAssociatedTokenAddressSync(mint, trader.publicKey);
 
+// after graduation the curve is closed and trading happens on the DAMM v2 pool
+if (virtualPool.poolState.isMigrated) {
+  const dammPool = deriveDammV2PoolAddress(DAMM_V2_MIGRATION_FEE_ADDRESS[poolConfig.migrationFeeOption], mint, NATIVE_MINT);
+  const amm = new CpAmm(connection);
+  const state = await amm.fetchPoolState(dammPool);
+  const held = new BN((await connection.getTokenAccountBalance(ata).catch(() => null))?.value.amount ?? "0");
+  const amount = selling
+    ? args.flags.sell === "all" ? held : new BN(Math.round(Number(args.flags.sell) * 10 ** decimals))
+    : new BN(Math.round(Number(args.flags.buy) * LAMPORTS_PER_SOL));
+  const result = await sendTx({
+    cli: args,
+    connection,
+    title: selling ? "Rehearsal sell on the graduated pool" : "Rehearsal buy on the graduated pool",
+    details: [["DAMM v2 pool", dammPool.toBase58()], ["trader", trader.publicKey.toBase58()], ["in", selling ? `${tokens(amount, decimals)} tokens` : `${sol(amount)} SOL`]],
+    build: async () =>
+      (
+        await amm.swap({
+          payer: trader.publicKey,
+          pool: dammPool,
+          inputTokenMint: selling ? mint : NATIVE_MINT,
+          outputTokenMint: selling ? NATIVE_MINT : mint,
+          amountIn: amount,
+          minimumAmountOut: new BN(0), // a rehearsal on devnet: no slippage guard
+          tokenAMint: state.tokenAMint,
+          tokenBMint: state.tokenBMint,
+          tokenAVault: state.tokenAVault,
+          tokenBVault: state.tokenBVault,
+          tokenAProgram: getTokenProgram(state.tokenAFlag),
+          tokenBProgram: getTokenProgram(state.tokenBFlag),
+          referralTokenAccount: null,
+          poolState: state,
+        })
+      ).instructions,
+    payer: trader,
+  });
+  process.exit(result.signature ? 0 : 1);
+}
+
 let amountIn: BN;
 if (selling) {
   const held = new BN((await connection.getTokenAccountBalance(ata)).value.amount);
@@ -52,7 +91,8 @@ const quote = client.pool.swapQuote2({
   amountIn,
   slippageBps: 300,
   currentPoint,
-  swapMode: SwapMode.ExactIn,
+  // a buy takes what the curve can still sell: the last buy before graduation is a partial fill
+  swapMode: selling ? SwapMode.ExactIn : SwapMode.PartialFill,
 });
 // with fees taken in SOL: on a buy the fee comes off the SOL in, on a sell off the SOL out
 const fee = quote.tradingFee.add(quote.protocolFee);
@@ -82,7 +122,7 @@ const result = await sendTx({
         pool,
         swapBaseForQuote: selling,
         referralTokenAccount: null,
-        swapMode: SwapMode.ExactIn,
+        swapMode: selling ? SwapMode.ExactIn : SwapMode.PartialFill,
         amountIn,
         minimumAmountOut: quote.minimumAmountOut,
       })

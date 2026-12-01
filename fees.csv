@@ -1,0 +1,4 @@
+date,cluster,source,amount_sol,amount_aloof,tx
+2026-12-01T14:56:44.226Z,devnet,curve,0.025586656,0,https://solscan.io/tx/sNsmCCb6WXngYBNZvygKbBcvQEEHBkoS3qgd67Ssoqa163UKeCxKTXHce6P4mEqTDJMrjNfGMKw6obUNhjrX6X3?cluster=devnet
+2026-12-01T15:15:10.381Z,devnet,curve,0.009969662,0,https://solscan.io/tx/5x2uSTkJsFkcyvzH61R84x1GV3uyPZCVeAmiqJNJFM6H8eSLQ1b5ke9sGftCbhWDdi1e4P3jsSCXxgvrz9CVLbKD?cluster=devnet
+2026-12-01T15:17:16.927Z,devnet,damm-v2,0.003352259,0,https://solscan.io/tx/PkDU5BfFJZ3WJ7CUKTNiEHD99H2zL7hMZsWDUfLP1dKcuoAH8s41Eah7g27P3seNfESLDcteVVUuZtmmbjNrdhh?cluster=devnet

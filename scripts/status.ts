@@ -57,7 +57,7 @@ line("curve", `${sol(state.quoteReserve)} of ${sol(threshold)} SOL raised · ${(
 // fees
 const { current, total } = await client.state.getPoolFeeMetrics(pool);
 line("fees claimable", `${sol(current.partnerQuoteFee)} SOL · ${tokens(current.partnerBaseFee, decimals)} ALOOF (curve)`);
-line("fees lifetime", `${sol(total.totalTradingQuoteFee)} SOL · ${tokens(total.totalTradingBaseFee, decimals)} ALOOF (curve, before Meteora's 20%)`);
+line("fees lifetime", `${sol(total.totalTradingQuoteFee)} SOL · ${tokens(total.totalTradingBaseFee, decimals)} ALOOF (curve, FEES' share: claimed + claimable)`);
 
 // graduation
 line("graduated", migrated ? "yes" : state.quoteReserve.gte(threshold) ? "threshold reached, waiting for the migrator" : "no");

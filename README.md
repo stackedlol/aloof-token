@@ -81,25 +81,37 @@ Discord, open the link, sign a message with the wallet that holds the cat (no tr
 gives the role. It checks again every 24 hours: cat gone, role gone. One cat, one seat. The channel has one rule:
 no trading info. That means no heads-up on dev-bag sales and no early calls on future ATTENTION coins.
 
-**Rehearsal** · devnet
-
-Not run yet: Solana closed the devnet RPC faucet, so the wallets have to be funded by hand at
-[faucet.solana.com](https://faucet.solana.com). Until then every transaction has been built and simulated
-against the live devnet programs (`--dry-run`): config creation, pool creation with the dev-bag first buy, and
-the club collection all pass. Results and links go here.
+**Rehearsal** · devnet · Dec 1, 2026 · every FEES and DEV transaction signed on the Ledger
 
 ```
- 1  addresses           both Ledger addresses shown on the device, funded            pending
- 2  grind → config → launch                                                           pending
- 3  buys at minute 0, 5, 20 from a second wallet; fee follows the schedule            pending
- 4  sell; fees accrue                                                                 pending
- 5  claim-fees; SOL lands in FEES; fees.csv row                                       pending
- 6  change the metadata: refused                                                      pending
- 7  club: collection, Candy Machine, price, open, buy a cat from the site,
-    burn confirmed, second buy from the same wallet refused, no rarity attribute      pending
- 8  insider chat: holder gets the role, non-holder refused, cat moved → role removed  pending
- 9  past the threshold; migrated to DAMM v2; LP locked to FEES                        pending
+ 1  addresses     both Ledger accounts read, funded from the faucet, each signed a transfer          done
+ 2  grind → config → launch    dev bag 20000000.720488 ALOOF = 2% in the first trade   done
+ 3  buys from a second wallet, fee against the schedule                                              done
+      buy      2 s   fee 50.01%   scheduled 50.00% + dynamic
+      buy    306 s   fee 13.65%   scheduled 13.59% + dynamic
+      buy   1206 s   fee  1.07%   scheduled  1.00% + dynamic
+ 4  sell: 1.08% fee, fees accrue                                                          done
+ 5  claim-fees: 0.025586656 SOL to FEES = exactly 80% of the fees paid; fees.csv row         done
+ 6  change the metadata as DEV, FEES and the recorded authority: refused                             done
+ 7  club: collection, Candy Machine (closed), 100 cats inserted and read back, no attributes         done
+      price, open, a cat bought from the site, second buy refused                                    pending
+ 8  insider chat: holder let in, non-holder refused, cat moved → removed                             pending
+ 9  past the 1 SOL threshold → DAMM v2; FEES' position 100% permanently locked;
+      its fees claimed (0.003352259 SOL)                                                         done
 ```
+
+Meteora's migrator keeper did not pick the pool up on devnet, so graduation was run by hand with
+`npm run migrate` (anyone can call it; the LP still goes where the config says). On mainnet the keeper does it.
+
+[config](https://solscan.io/tx/3dFg2KTBaCoKvrUSKpB8qxrVZ1EwVLf1E3Vrvw49Aq6DHSgU8tRjDV8TbFfw3q2RTZyHjQ9UyMKgQWE6ACXVdd8A?cluster=devnet) ·
+[launch](https://solscan.io/tx/2byzG47fDsFa1dpLSKNAxL9GLRhFfweMSYG45WEg6NSqfuxidUyoL3qC7SificcJoYgSJkt9QN6NmWE7VvXoRDfM?cluster=devnet) ·
+[token](https://solscan.io/account/2YQaTSSoEgzMDQMyk7KkqBDwBLXHZ3Rpzpm7peAifoof?cluster=devnet) ·
+[first claim](https://solscan.io/tx/sNsmCCb6WXngYBNZvygKbBcvQEEHBkoS3qgd67Ssoqa163UKeCxKTXHce6P4mEqTDJMrjNfGMKw6obUNhjrX6X3?cluster=devnet) ·
+[collection](https://solscan.io/tx/3hSvnf9Nv112mUQ3eTzbCmpxd9nZ818zxyPvRFs3YNENqrmurJu4w2fDfp3StCpuXfQ3x8v6JmotpWTsYPrfgbUD?cluster=devnet) ·
+[Candy Machine](https://solscan.io/tx/2ABC7u2d3nYUACBg5ZDeswKzoU87mYoFKnXBw8rVsA2Ps9ocY7nUyMiAJ3SNMkfMx4ASss18Mz9gLfxt4KVUqTax?cluster=devnet) ·
+[graduation](https://solscan.io/tx/5tVypXuXk4CoPrgx9QUH6PxZmLHoERbNJq93fZX8PzPPvfbwffwMEXRU4E5kEcKeB4sTfbRepeBqgZSz7bHyqm6t?cluster=devnet) ·
+[LP fee claim](https://solscan.io/tx/PkDU5BfFJZ3WJ7CUKTNiEHD99H2zL7hMZsWDUfLP1dKcuoAH8s41Eah7g27P3seNfESLDcteVVUuZtmmbjNrdhh?cluster=devnet) ·
+[addresses](deployments/devnet.json)
 
 **Run it**
 
