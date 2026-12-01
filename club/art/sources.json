@@ -1,612 +1,618 @@
 [
  {
   "n": "001",
-  "sheet": "20 \u00b7 Royal \u00b7 Stars",
+  "sheet": "20 · Royal · Stars",
   "step": 16,
   "pose": 2
  },
  {
   "n": "002",
-  "sheet": "08 \u00b7 Pocket \u00b7 Blocks",
+  "sheet": "08 · Pocket · Blocks",
   "step": 15,
   "pose": 0
  },
  {
   "n": "003",
-  "sheet": "11 \u00b7 Gilt \u00b7 Burst",
+  "sheet": "11 · Gilt · Burst",
   "step": 14,
   "pose": 1
  },
  {
   "n": "004",
-  "sheet": "38 \u00b7 Calico \u00b7 Patches",
+  "sheet": "38 · Calico · Patches",
   "step": 16,
   "pose": 0
  },
  {
   "n": "005",
-  "sheet": "03 \u00b7 Mint \u00b7 Twill",
+  "sheet": "03 · Mint · Twill",
   "step": 16,
   "pose": 0
  },
  {
   "n": "006",
-  "sheet": "53 \u00b7 Stained \u00b7 Glass",
+  "sheet": "53 · Stained · Glass",
   "step": 16,
   "pose": 0
  },
  {
   "n": "007",
-  "sheet": "25 \u00b7 Peach \u00b7 Bloom",
+  "sheet": "25 · Peach · Bloom",
   "step": 15,
   "pose": 0
  },
  {
   "n": "008",
-  "sheet": "12 \u00b7 Lavender \u00b7 Argyle",
+  "sheet": "12 · Lavender · Argyle",
   "step": 14,
   "pose": 2
  },
  {
   "n": "009",
-  "sheet": "50 \u00b7 Blaze \u00b7 Fire",
+  "sheet": "50 · Blaze · Fire",
   "step": 16,
   "pose": 2
  },
  {
   "n": "010",
-  "sheet": "35 \u00b7 Print \u00b7 Scanline",
+  "sheet": "35 · Print · Scanline",
   "step": 16,
   "pose": 1
  },
  {
   "n": "011",
-  "sheet": "45 \u00b7 Signal \u00b7 Static",
+  "sheet": "45 · Signal · Static",
   "step": 15,
   "pose": 0
  },
  {
   "n": "012",
-  "sheet": "29 \u00b7 Prism \u00b7 Barcode",
+  "sheet": "29 · Prism · Barcode",
   "step": 12,
   "pose": 1
  },
  {
   "n": "013",
-  "sheet": "30 \u00b7 Holo \u00b7 Foil",
+  "sheet": "30 · Holo · Foil",
   "step": 15,
   "pose": 0
  },
  {
   "n": "014",
-  "sheet": "56 \u00b7 Op \u00b7 Illusion",
+  "sheet": "56 · Op · Illusion",
   "step": 16,
   "pose": 0
  },
  {
   "n": "015",
-  "sheet": "58 \u00b7 Daylight \u00b7 Sky",
+  "sheet": "58 · Daylight · Sky",
   "step": 16,
   "pose": 0
  },
  {
   "n": "016",
-  "sheet": "43 \u00b7 Classic \u00b7 1-bit",
+  "sheet": "43 · Classic · 1-bit",
   "step": 16,
   "pose": 1
  },
  {
   "n": "017",
-  "sheet": "10 \u00b7 Mono \u00b7 Pinstripe",
+  "sheet": "10 · Mono · Pinstripe",
   "step": 16,
   "pose": 0
  },
  {
   "n": "018",
-  "sheet": "14 \u00b7 Arctic \u00b7 Chevron",
+  "sheet": "14 · Arctic · Chevron",
   "step": 16,
   "pose": 0
  },
  {
   "n": "019",
-  "sheet": "25 \u00b7 Peach \u00b7 Bloom",
+  "sheet": "25 · Peach · Bloom",
   "step": 16,
   "pose": 1
  },
  {
   "n": "020",
-  "sheet": "24 \u00b7 Forest \u00b7 Scales",
+  "sheet": "24 · Forest · Scales",
   "step": 15,
   "pose": 0
  },
  {
   "n": "021",
-  "sheet": "42 \u00b7 Cycle \u00b7 Palette",
+  "sheet": "42 · Cycle · Palette",
   "step": 14,
   "pose": 1
  },
  {
   "n": "022",
-  "sheet": "21 \u00b7 Plan \u00b7 Plus",
+  "sheet": "21 · Plan · Plus",
   "step": 15,
   "pose": 2
  },
  {
   "n": "023",
-  "sheet": "52 \u00b7 Sign \u00b7 Neon",
+  "sheet": "52 · Sign · Neon",
   "step": 16,
   "pose": 1
  },
  {
   "n": "024",
-  "sheet": "31 \u00b7 Laser \u00b7 Glow",
+  "sheet": "31 · Laser · Glow",
   "step": 15,
   "pose": 1
  },
  {
   "n": "025",
-  "sheet": "09 \u00b7 Riso \u00b7 Grain",
+  "sheet": "09 · Riso · Grain",
   "step": 13,
   "pose": 0
  },
  {
   "n": "026",
-  "sheet": "23 \u00b7 Vapor \u00b7 Glitch",
+  "sheet": "23 · Vapor · Glitch",
   "step": 16,
   "pose": 1
  },
  {
   "n": "027",
-  "sheet": "53 \u00b7 Stained \u00b7 Glass",
+  "sheet": "53 · Stained · Glass",
   "step": 15,
   "pose": 1
  },
  {
   "n": "028",
-  "sheet": "48 \u00b7 Disco \u00b7 Mirrorball",
+  "sheet": "48 · Disco · Mirrorball",
   "step": 16,
   "pose": 2
  },
  {
   "n": "029",
-  "sheet": "15 \u00b7 Candy \u00b7 Weave",
+  "sheet": "15 · Candy · Weave",
   "step": 12,
   "pose": 1
  },
  {
   "n": "030",
-  "sheet": "21 \u00b7 Plan \u00b7 Plus",
+  "sheet": "21 · Plan · Plus",
   "step": 16,
   "pose": 1
  },
  {
   "n": "031",
-  "sheet": "39 \u00b7 Tiger \u00b7 Stripes",
+  "sheet": "39 · Tiger · Stripes",
   "step": 16,
   "pose": 1
  },
  {
   "n": "032",
-  "sheet": "60 \u00b7 Aqua \u00b7 Underwater",
+  "sheet": "60 · Aqua · Underwater",
   "step": 16,
   "pose": 2
  },
  {
   "n": "033",
-  "sheet": "05 \u00b7 Sunset \u00b7 Scan",
+  "sheet": "05 · Sunset · Scan",
   "step": 16,
   "pose": 1
  },
  {
   "n": "034",
-  "sheet": "36 \u00b7 Melt \u00b7 Drip",
+  "sheet": "36 · Melt · Drip",
   "step": 15,
   "pose": 0
  },
  {
   "n": "035",
-  "sheet": "03 \u00b7 Mint \u00b7 Twill",
+  "sheet": "03 · Mint · Twill",
   "step": 15,
   "pose": 2
  },
  {
   "n": "036",
-  "sheet": "40 \u00b7 Blizzard \u00b7 Snow",
+  "sheet": "40 · Blizzard · Snow",
   "step": 16,
   "pose": 1
  },
  {
   "n": "037",
-  "sheet": "58 \u00b7 Daylight \u00b7 Sky",
+  "sheet": "58 · Daylight · Sky",
   "step": 12,
   "pose": 2
  },
  {
   "n": "038",
-  "sheet": "40 \u00b7 Blizzard \u00b7 Snow",
+  "sheet": "40 · Blizzard · Snow",
   "step": 12,
   "pose": 0
  },
  {
   "n": "039",
-  "sheet": "44 \u00b7 Miami \u00b7 Sun",
+  "sheet": "44 · Miami · Sun",
   "step": 16,
   "pose": 2
  },
  {
   "n": "040",
-  "sheet": "51 \u00b7 Ghost \u00b7 Appear",
+  "sheet": "51 · Ghost · Appear",
   "step": 15,
   "pose": 0
  },
  {
   "n": "041",
-  "sheet": "01 \u00b7 Base \u00b7 Halftone",
+  "sheet": "01 · Base · Halftone",
   "step": 16,
   "pose": 2
  },
  {
   "n": "042",
-  "sheet": "33 \u00b7 Anaglyph \u00b7 3D",
+  "sheet": "33 · Anaglyph · 3D",
   "step": 16,
   "pose": 2
  },
  {
   "n": "043",
-  "sheet": "51 \u00b7 Ghost \u00b7 Appear",
+  "sheet": "51 · Ghost · Appear",
   "step": 16,
   "pose": 2
  },
  {
   "n": "044",
-  "sheet": "55 \u00b7 Donut \u00b7 Sprinkles",
+  "sheet": "55 · Donut · Sprinkles",
   "step": 14,
   "pose": 0
  },
  {
   "n": "045",
-  "sheet": "22 \u00b7 News \u00b7 Bayer",
+  "sheet": "22 · News · Bayer",
   "step": 14,
   "pose": 1
  },
  {
   "n": "046",
-  "sheet": "55 \u00b7 Donut \u00b7 Sprinkles",
+  "sheet": "55 · Donut · Sprinkles",
   "step": 16,
   "pose": 1
  },
  {
   "n": "047",
-  "sheet": "19 \u00b7 Tang \u00b7 Polka",
+  "sheet": "19 · Tang · Polka",
   "step": 13,
   "pose": 1
  },
  {
   "n": "048",
-  "sheet": "15 \u00b7 Candy \u00b7 Weave",
+  "sheet": "15 · Candy · Weave",
   "step": 16,
   "pose": 2
  },
  {
   "n": "049",
-  "sheet": "27 \u00b7 Tartan \u00b7 Plaid",
+  "sheet": "27 · Tartan · Plaid",
   "step": 14,
   "pose": 1
  },
  {
   "n": "050",
-  "sheet": "07 \u00b7 Neon \u00b7 Grid",
+  "sheet": "07 · Neon · Grid",
   "step": 12,
   "pose": 1
  },
  {
   "n": "051",
-  "sheet": "59 \u00b7 Moon \u00b7 Rise",
+  "sheet": "59 · Moon · Rise",
   "step": 16,
   "pose": 2
  },
  {
   "n": "052",
-  "sheet": "27 \u00b7 Tartan \u00b7 Plaid",
+  "sheet": "27 · Tartan · Plaid",
   "step": 16,
   "pose": 2
  },
  {
   "n": "053",
-  "sheet": "12 \u00b7 Lavender \u00b7 Argyle",
+  "sheet": "12 · Lavender · Argyle",
   "step": 16,
   "pose": 1
  },
  {
   "n": "054",
-  "sheet": "41 \u00b7 Spectrum \u00b7 Hue",
+  "sheet": "41 · Spectrum · Hue",
   "step": 16,
   "pose": 1
  },
  {
   "n": "055",
-  "sheet": "57 \u00b7 Block \u00b7 Extrude",
+  "sheet": "57 · Block · Extrude",
   "step": 13,
   "pose": 0
  },
  {
   "n": "056",
-  "sheet": "04 \u00b7 Sakura \u00b7 Rings",
+  "sheet": "04 · Sakura · Rings",
   "step": 16,
   "pose": 2
  },
  {
   "n": "057",
-  "sheet": "19 \u00b7 Tang \u00b7 Polka",
+  "sheet": "19 · Tang · Polka",
   "step": 16,
   "pose": 0
  },
  {
   "n": "058",
-  "sheet": "22 \u00b7 News \u00b7 Bayer",
+  "sheet": "22 · News · Bayer",
   "step": 16,
   "pose": 2
  },
  {
   "n": "059",
-  "sheet": "42 \u00b7 Cycle \u00b7 Palette",
+  "sheet": "42 · Cycle · Palette",
   "step": 16,
   "pose": 0
  },
  {
   "n": "060",
-  "sheet": "57 \u00b7 Block \u00b7 Extrude",
+  "sheet": "57 · Block · Extrude",
   "step": 16,
   "pose": 2
  },
  {
   "n": "061",
-  "sheet": "17 \u00b7 Matrix \u00b7 Rain",
+  "sheet": "17 · Matrix · Rain",
   "step": 15,
   "pose": 0
  },
  {
   "n": "062",
-  "sheet": "08 \u00b7 Pocket \u00b7 Blocks",
+  "sheet": "08 · Pocket · Blocks",
   "step": 16,
   "pose": 2
  },
  {
   "n": "063",
-  "sheet": "28 \u00b7 Graphite \u00b7 Maze",
+  "sheet": "28 · Graphite · Maze",
   "step": 16,
   "pose": 1
  },
  {
   "n": "064",
-  "sheet": "37 \u00b7 Topo \u00b7 Contour",
+  "sheet": "37 · Topo · Contour",
   "step": 16,
   "pose": 0
  },
  {
   "n": "065",
-  "sheet": "13 \u00b7 Clay \u00b7 Brick",
+  "sheet": "13 · Clay · Brick",
   "step": 13,
   "pose": 1
  },
  {
   "n": "066",
-  "sheet": "56 \u00b7 Op \u00b7 Illusion",
+  "sheet": "56 · Op · Illusion",
   "step": 13,
   "pose": 2
  },
  {
   "n": "067",
-  "sheet": "29 \u00b7 Prism \u00b7 Barcode",
+  "sheet": "29 · Prism · Barcode",
   "step": 16,
   "pose": 0
  },
  {
   "n": "068",
-  "sheet": "50 \u00b7 Blaze \u00b7 Fire",
+  "sheet": "50 · Blaze · Fire",
   "step": 14,
   "pose": 1
  },
  {
   "n": "069",
-  "sheet": "02 \u00b7 Chalk \u00b7 Crosshatch",
+  "sheet": "02 · Chalk · Crosshatch",
   "step": 14,
   "pose": 0
  },
  {
   "n": "070",
-  "sheet": "24 \u00b7 Forest \u00b7 Scales",
+  "sheet": "24 · Forest · Scales",
   "step": 16,
   "pose": 1
  },
  {
   "n": "071",
-  "sheet": "37 \u00b7 Topo \u00b7 Contour",
+  "sheet": "37 · Topo · Contour",
   "step": 15,
   "pose": 1
  },
  {
   "n": "072",
-  "sheet": "02 \u00b7 Chalk \u00b7 Crosshatch",
+  "sheet": "02 · Chalk · Crosshatch",
   "step": 16,
   "pose": 2
  },
  {
   "n": "073",
-  "sheet": "09 \u00b7 Riso \u00b7 Grain",
+  "sheet": "09 · Riso · Grain",
   "step": 16,
   "pose": 1
  },
  {
   "n": "074",
-  "sheet": "20 \u00b7 Royal \u00b7 Stars",
+  "sheet": "20 · Royal · Stars",
   "step": 14,
   "pose": 1
  },
  {
   "n": "075",
-  "sheet": "59 \u00b7 Moon \u00b7 Rise",
+  "sheet": "59 · Moon · Rise",
   "step": 15,
   "pose": 0
  },
  {
   "n": "076",
-  "sheet": "04 \u00b7 Sakura \u00b7 Rings",
+  "sheet": "04 · Sakura · Rings",
   "step": 14,
   "pose": 0
  },
  {
   "n": "077",
-  "sheet": "26 \u00b7 Thermal \u00b7 Spiral",
+  "sheet": "26 · Thermal · Spiral",
   "step": 12,
   "pose": 0
  },
  {
   "n": "078",
-  "sheet": "11 \u00b7 Gilt \u00b7 Burst",
+  "sheet": "11 · Gilt · Burst",
   "step": 16,
   "pose": 2
  },
  {
   "n": "079",
-  "sheet": "38 \u00b7 Calico \u00b7 Patches",
+  "sheet": "38 · Calico · Patches",
   "step": 15,
   "pose": 1
  },
  {
   "n": "080",
-  "sheet": "46 \u00b7 Emerge \u00b7 Surface",
+  "sheet": "46 · Emerge · Surface",
   "step": 16,
   "pose": 1
  },
  {
   "n": "081",
-  "sheet": "26 \u00b7 Thermal \u00b7 Spiral",
+  "sheet": "26 · Thermal · Spiral",
   "step": 16,
   "pose": 2
  },
  {
   "n": "082",
-  "sheet": "30 \u00b7 Holo \u00b7 Foil",
+  "sheet": "30 · Holo · Foil",
   "step": 16,
   "pose": 1
  },
  {
   "n": "083",
-  "sheet": "18 \u00b7 Gum \u00b7 Bubbles",
+  "sheet": "18 · Gum · Bubbles",
   "step": 16,
   "pose": 1
  },
  {
   "n": "084",
-  "sheet": "06 \u00b7 Ocean \u00b7 Waves",
+  "sheet": "06 · Ocean · Waves",
   "step": 16,
   "pose": 0
  },
  {
   "n": "085",
-  "sheet": "16 \u00b7 Ember \u00b7 Rise",
+  "sheet": "16 · Ember · Rise",
   "step": 16,
   "pose": 2
  },
  {
   "n": "086",
-  "sheet": "36 \u00b7 Melt \u00b7 Drip",
+  "sheet": "36 · Melt · Drip",
   "step": 16,
   "pose": 2
  },
  {
   "n": "087",
-  "sheet": "17 \u00b7 Matrix \u00b7 Rain",
+  "sheet": "17 · Matrix · Rain",
   "step": 16,
   "pose": 1
  },
  {
   "n": "088",
-  "sheet": "31 \u00b7 Laser \u00b7 Glow",
+  "sheet": "31 · Laser · Glow",
   "step": 16,
   "pose": 2
  },
  {
   "n": "089",
-  "sheet": "32 \u00b7 Sticker \u00b7 Die-cut",
+  "sheet": "32 · Sticker · Die-cut",
   "step": 16,
   "pose": 2
  },
  {
   "n": "090",
-  "sheet": "34 \u00b7 Resolve \u00b7 Pixels",
+  "sheet": "34 · Resolve · Pixels",
   "step": 16,
   "pose": 1
  },
  {
   "n": "091",
-  "sheet": "48 \u00b7 Disco \u00b7 Mirrorball",
+  "sheet": "48 · Disco · Mirrorball",
   "step": 14,
   "pose": 0
  },
  {
   "n": "092",
-  "sheet": "13 \u00b7 Clay \u00b7 Brick",
+  "sheet": "13 · Clay · Brick",
   "step": 16,
   "pose": 0
  },
  {
   "n": "093",
-  "sheet": "33 \u00b7 Anaglyph \u00b7 3D",
+  "sheet": "33 · Anaglyph · 3D",
   "step": 15,
   "pose": 0
  },
  {
   "n": "094",
-  "sheet": "47 \u00b7 Mesh \u00b7 Wireframe",
+  "sheet": "47 · Mesh · Wireframe",
   "step": 16,
   "pose": 0
  },
  {
   "n": "095",
-  "sheet": "54 \u00b7 Chrome \u00b7 Mirror",
+  "sheet": "54 · Chrome · Mirror",
   "step": 16,
   "pose": 1
  },
  {
   "n": "096",
-  "sheet": "49 \u00b7 Assemble \u00b7 Dust",
+  "sheet": "49 · Assemble · Dust",
   "step": 16,
   "pose": 1
  },
  {
   "n": "097",
-  "sheet": "14 \u00b7 Arctic \u00b7 Chevron",
+  "sheet": "14 · Arctic · Chevron",
   "step": 13,
   "pose": 2
  },
  {
   "n": "098",
-  "sheet": "45 \u00b7 Signal \u00b7 Static",
+  "sheet": "45 · Signal · Static",
   "step": 16,
   "pose": 2
  },
  {
   "n": "099",
-  "sheet": "47 \u00b7 Mesh \u00b7 Wireframe",
+  "sheet": "47 · Mesh · Wireframe",
   "step": 13,
   "pose": 2
  },
  {
   "n": "100",
-  "sheet": "07 \u00b7 Neon \u00b7 Grid",
+  "sheet": "07 · Neon · Grid",
   "step": 16,
   "pose": 2
  },
  {
   "n": "101",
-  "sheet": "Wild \u00b7 Resolve",
-  "by": "aloof/scripts/art/wild-cats.mjs"
+  "sheet": "61 · Phoenix · Inferno",
+  "step": 16,
+  "pose": 0,
+  "note": "Made with the studio's v7 generator like the others, from one style row added for this cat alone.",
+  "row": "[\"Phoenix\",  \"Rise\",       \"#0a0612\", \"#2a1a3a\", \"#1a0630\", \"#2a0a3a\", \"#ffffff\", \"#ff5a1f\", \"#ffffff\", { label: \"Inferno\", finish: \"holo\", tones: [\"#ff2b6a\", \"#ff7a1f\", \"#ffd23f\", \"#fff7c2\", \"#7a3cff\", \"#19f5ff\"], flames: [\"#ffffff\", \"#19f5ff\", \"#7a3cff\", \"#ff2b6a\"] }]"
  },
  {
   "n": "102",
-  "sheet": "Wild \u00b7 Glitch",
-  "by": "aloof/scripts/art/wild-cats.mjs"
+  "sheet": "63 · Toxic · Ooze",
+  "step": 16,
+  "pose": 2,
+  "note": "Made with the studio's v7 generator like the others, from one style row added for this cat alone.",
+  "row": "[\"Toxic\",    \"Caustic\",    \"#061006\", \"#17361a\", \"#d8ff5a\", \"#0a1f0c\", \"#f0ffd0\", \"#5be04a\", \"#f0ffd0\", { label: \"Ooze\", finish: \"glass\", outline: true, melt: true, tones: [\"#d8ff5a\", \"#5be04a\", \"#19f5ff\", \"#b78cff\", \"#ff3df0\", \"#ffe14d\"], tonesSh: [\"#8aa832\", \"#2f8a2a\", \"#0f9aa3\", \"#6a4cb0\", \"#a8249c\", \"#b39a1f\"], aura: [\"#5be04a\", \"#2f8a2a\", \"#17361a\"] }]"
  }
 ]
