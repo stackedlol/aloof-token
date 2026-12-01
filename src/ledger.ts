@@ -46,6 +46,7 @@ const LEDGER_ERRORS: Record<number, string> = {
   0x5515: "The Ledger is locked. Unlock it and open the Solana app.",
   0x6511: "The Solana app is not open on the Ledger.",
   0x6a81: "The Solana app is not open on the Ledger.",
+  0x6d01: "The Solana app is not open on the Ledger.",
   0x6d02: "The Solana app is not open on the Ledger.",
   0x6e00: "The Solana app is not open on the Ledger.",
   0x6e01: "The Solana app is not open on the Ledger.",
