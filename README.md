@@ -106,6 +106,11 @@ no trading info. That means no heads-up on dev-bag sales and no early calls on f
       its fees claimed (0.003352259 SOL)                                                         done
 ```
 
+After the rehearsal the testnet club was rebuilt once, with local test keys in place of the Ledger, so that it
+holds the same 100 cats mainnet will sell (001 to 102, without 033 and 073) and stands at 100 of 100:
+collection `3bPRPJAf7HibaKDNcecYVeKo4JHVHsRtLqF4WLoU33GL`, Candy Machine `GNwofLTxfNgMcVMy3fjt2Etv7XNrEY3WssP2pFCAwKcS`. The first club's addresses are kept in
+[deployments/devnet.first-club.json](deployments/devnet.first-club.json).
+
 Meteora's migrator keeper did not pick the pool up on devnet, so graduation was run by hand with
 `npm run migrate` (anyone can call it; the LP still goes where the config says). On mainnet the keeper does it.
 

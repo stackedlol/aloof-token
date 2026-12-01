@@ -13,18 +13,18 @@
   "launchTx": "2byzG47fDsFa1dpLSKNAxL9GLRhFfweMSYG45WEg6NSqfuxidUyoL3qC7SificcJoYgSJkt9QN6NmWE7VvXoRDfM",
   "launchedAt": "1796136146",
   "club": {
-    "collection": "9MvEgRqPtaLVLnH8oD7EQ1noS6pR3cgvfTxWUVtmXPWB",
-    "collectionTx": "3hSvnf9Nv112mUQ3eTzbCmpxd9nZ818zxyPvRFs3YNENqrmurJu4w2fDfp3StCpuXfQ3x8v6JmotpWTsYPrfgbUD",
-    "candyMachine": "CDCsfWRT2sEWNd6aaTuKNB5zGCi2kZvZKeUUkEkxSJCf",
-    "candyGuard": "2KREYqnLX4ZkdSQwY8kFgKcYjLQbnSeJnp7Ei5o7E9uw",
+    "collection": "3bPRPJAf7HibaKDNcecYVeKo4JHVHsRtLqF4WLoU33GL",
+    "collectionTx": "5CsxKPVX6kvGWAvTME8FGwzZ6yNN84wFjywHCfUXzFppBbjTdeMp389iM6UFetR6i4hwAzpJu2t5oKeetQ4mvYRL",
+    "candyMachine": "GNwofLTxfNgMcVMy3fjt2Etv7XNrEY3WssP2pFCAwKcS",
+    "candyGuard": "CjBusSYeYypzh5GHmfqCe6xZiCsSUzCjKoKFVs52xuA2",
     "payment": "burn",
     "priceAloof": 1000,
     "destinationAta": null,
     "size": 100,
     "mintLimitId": 1,
     "open": true,
-    "candyMachineTx": "2ABC7u2d3nYUACBg5ZDeswKzoU87mYoFKnXBw8rVsA2Ps9ocY7nUyMiAJ3SNMkfMx4ASss18Mz9gLfxt4KVUqTax",
-    "priceTx": "2J52h4U9gnEKCiRZ4vmZFiK5MbnLQKcqPkzGbWLVtRYhwf1VQVaLAGKpyKWs9Jpaut2kzAUXaCNVEc4kC47RoE7b"
+    "candyMachineTx": "42oEHza815bKoRKwLGyF3rtgPCftGM6cVPY4JvRNd3nBHyPYkewd4eS362eCKv5zznP6TrEBc1351KxajPD9qt9F",
+    "priceTx": "seQd2TLyFBq4YbAJr1MLGErKghPSY55xSHVAdE1FhC46vtDKs3HJ3qnqvAoigxoVtnYKM5JJjBLdYMHgczUMngg"
   },
   "migrateTx": "5tVypXuXk4CoPrgx9QUH6PxZmLHoERbNJq93fZX8PzPPvfbwffwMEXRU4E5kEcKeB4sTfbRepeBqgZSz7bHyqm6t"
 }

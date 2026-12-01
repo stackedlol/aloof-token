@@ -1,0 +1,17 @@
+{
+  "_": "The first testnet club (Dec 1, 2026): created and run with the Ledger, cats 001 to 100. Two were bought as tests (033, and 073 which was burned afterwards). Replaced on the testnet by a second club that holds the same 100 cats mainnet will sell.",
+  "club": {
+    "collection": "9MvEgRqPtaLVLnH8oD7EQ1noS6pR3cgvfTxWUVtmXPWB",
+    "collectionTx": "3hSvnf9Nv112mUQ3eTzbCmpxd9nZ818zxyPvRFs3YNENqrmurJu4w2fDfp3StCpuXfQ3x8v6JmotpWTsYPrfgbUD",
+    "candyMachine": "CDCsfWRT2sEWNd6aaTuKNB5zGCi2kZvZKeUUkEkxSJCf",
+    "candyGuard": "2KREYqnLX4ZkdSQwY8kFgKcYjLQbnSeJnp7Ei5o7E9uw",
+    "payment": "burn",
+    "priceAloof": 1000,
+    "destinationAta": null,
+    "size": 100,
+    "mintLimitId": 1,
+    "open": true,
+    "candyMachineTx": "2ABC7u2d3nYUACBg5ZDeswKzoU87mYoFKnXBw8rVsA2Ps9ocY7nUyMiAJ3SNMkfMx4ASss18Mz9gLfxt4KVUqTax",
+    "priceTx": "2J52h4U9gnEKCiRZ4vmZFiK5MbnLQKcqPkzGbWLVtRYhwf1VQVaLAGKpyKWs9Jpaut2kzAUXaCNVEc4kC47RoE7b"
+  }
+}

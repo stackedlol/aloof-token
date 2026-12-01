@@ -67,7 +67,7 @@
     "symbol": "ALOOFC",
     "size": 100,
     "retired": [33, 73],
-    "_retired": "Minted on the testnet as tests (Dec 1, 2026) and not sold. 101 and 102 take their places, so 100 cats are for sale. The testnet club itself holds 001 to 100.",
+    "_retired": "Minted on the testnet as tests (Dec 1, 2026) and not sold. 101 and 102 take their places, so 100 cats are for sale. The first testnet club held 001 to 100; the second holds the same 100 as mainnet.",
     "itemPrefix": "ALOOF #",
     "payment": "burn",
     "_payment": "\"burn\" (ALOOF spent on a cat is destroyed) or \"pay\" (it goes to FEES).",
@@ -94,7 +94,7 @@
     "fees": { "decaySeconds": 900 },
     "curve": { "initialMarketCapSol": 0.75, "migrationMarketCapSol": 3 },
     "devBag": { "percentOfSupply": 2 },
-    "club": { "payment": "burn", "priceAloof": 1000, "retired": [] },
+    "club": { "payment": "burn", "priceAloof": 1000 },
     "site": { "tagline": "devnet rehearsal", "hypothesis": "devnet rehearsal" }
   }
 }
