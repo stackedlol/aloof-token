@@ -22,8 +22,9 @@
     "destinationAta": null,
     "size": 100,
     "mintLimitId": 1,
-    "open": false,
-    "candyMachineTx": "2ABC7u2d3nYUACBg5ZDeswKzoU87mYoFKnXBw8rVsA2Ps9ocY7nUyMiAJ3SNMkfMx4ASss18Mz9gLfxt4KVUqTax"
+    "open": true,
+    "candyMachineTx": "2ABC7u2d3nYUACBg5ZDeswKzoU87mYoFKnXBw8rVsA2Ps9ocY7nUyMiAJ3SNMkfMx4ASss18Mz9gLfxt4KVUqTax",
+    "priceTx": "2J52h4U9gnEKCiRZ4vmZFiK5MbnLQKcqPkzGbWLVtRYhwf1VQVaLAGKpyKWs9Jpaut2kzAUXaCNVEc4kC47RoE7b"
   },
   "migrateTx": "5tVypXuXk4CoPrgx9QUH6PxZmLHoERbNJq93fZX8PzPPvfbwffwMEXRU4E5kEcKeB4sTfbRepeBqgZSz7bHyqm6t"
 }

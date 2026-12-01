@@ -93,9 +93,12 @@ no trading info. That means no heads-up on dev-bag sales and no early calls on f
  4  sell: 1.08% fee, fees accrue                                                          done
  5  claim-fees: 0.025586656 SOL to FEES = exactly 80% of the fees paid; fees.csv row         done
  6  change the metadata as DEV, FEES and the recorded authority: refused                             done
- 7  club: collection, Candy Machine (closed), 100 cats inserted and read back, no attributes         done
-      price, open, a cat bought from the site, second buy refused                                    pending
- 8  insider chat: holder let in, non-holder refused, cat moved → removed                             pending
+ 7  club: collection, Candy Machine, 100 cats inserted and read back, no attributes                 done
+      opened at 1,000 ALOOF; ALOOF #033 bought by the second wallet; 1,000 ALOOF burned
+      (supply 1,000,000,000 → 999,999,000); second buy refused: AllowedMintLimitReached            done
+      the same buy through the site with a browser wallet                                            pending
+ 8  insider chat: the holdings lookup and verify logic let the cat's wallet in                       done
+      end to end through Telegram on the deployed site; cat moved → removed                          pending
  9  past the 1 SOL threshold → DAMM v2; FEES' position 100% permanently locked;
       its fees claimed (0.003352259 SOL)                                                         done
 ```

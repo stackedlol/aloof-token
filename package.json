@@ -10,6 +10,7 @@
     "create-config": "tsx scripts/create-config.ts",
     "launch": "tsx scripts/launch.ts",
     "trade": "tsx scripts/trade.ts",
+    "club-buy": "tsx scripts/club-buy.ts",
     "claim-fees": "tsx scripts/claim-fees.ts",
     "migrate": "tsx scripts/migrate.ts",
     "status": "tsx scripts/status.ts",
