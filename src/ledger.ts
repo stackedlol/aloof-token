@@ -268,14 +268,12 @@ const isComputeBudget = (ix: TransactionInstruction) => ix.programId.equals(Comp
 
 async function assemble(req: SendRequest, units: number | null) {
   const instructions = (await req.build()).filter((ix) => !isComputeBudget(ix));
-  const budget: TransactionInstruction[] = [];
-  if (units !== null) {
-    budget.push(ComputeBudgetProgram.setComputeUnitLimit({ units: Math.min(1_400_000, Math.ceil(units * 1.25) + 5_000) }));
-    const price = req.cli.cluster === "mainnet" ? (req.priorityMicroLamports ?? 0) : 0;
-    if (price > 0) budget.push(ComputeBudgetProgram.setComputeUnitPrice({ microLamports: price }));
-  } else {
-    budget.push(ComputeBudgetProgram.setComputeUnitLimit({ units: 1_400_000 }));
-  }
+  // The simulated draft and the signed transaction have the same shape: a unit limit, then on mainnet a unit
+  // price, then the instructions. Only the limit's number changes once the simulation says what is needed.
+  const limit = units === null ? 1_400_000 : Math.min(1_400_000, Math.ceil(units * 1.25) + 5_000);
+  const budget = [ComputeBudgetProgram.setComputeUnitLimit({ units: limit })];
+  const price = req.cli.cluster === "mainnet" ? (req.priorityMicroLamports ?? 0) : 0;
+  if (price > 0) budget.push(ComputeBudgetProgram.setComputeUnitPrice({ microLamports: price }));
   const latest = await req.connection.getLatestBlockhash("confirmed");
   const tx = new Transaction({ feePayer: req.payer.publicKey, ...latest });
   tx.add(...budget, ...instructions);

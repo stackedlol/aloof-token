@@ -7,9 +7,9 @@
  *   npm run claim-fees -- --cluster devnet
  */
 import { appendFileSync, existsSync } from "node:fs";
-import { CpAmm, getUnClaimLpFee } from "@meteora-ag/cp-amm-sdk";
+import { CpAmm, getTokenProgram, getUnClaimLpFee } from "@meteora-ag/cp-amm-sdk";
 import { DAMM_V2_MIGRATION_FEE_ADDRESS, deriveDammV2PoolAddress } from "@meteora-ag/dynamic-bonding-curve-sdk";
-import { NATIVE_MINT, TOKEN_PROGRAM_ID } from "@solana/spl-token";
+import { NATIVE_MINT } from "@solana/spl-token";
 import { PublicKey } from "@solana/web3.js";
 import BN from "bn.js";
 import { cli, confirmMainnet, loadConfig, needDeployed, readDeployment } from "../src/config.js";
@@ -133,8 +133,8 @@ for (const { position, positionNftAccount, positionState } of positions) {
           tokenBMint: poolState.tokenBMint,
           tokenAVault: poolState.tokenAVault,
           tokenBVault: poolState.tokenBVault,
-          tokenAProgram: TOKEN_PROGRAM_ID,
-          tokenBProgram: TOKEN_PROGRAM_ID,
+          tokenAProgram: getTokenProgram(poolState.tokenAFlag),
+          tokenBProgram: getTokenProgram(poolState.tokenBFlag),
         })
       ).instructions,
     payer: fees,
