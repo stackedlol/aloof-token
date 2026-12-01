@@ -27,7 +27,9 @@ const configAddress = new PublicKey(needDeployed(deployment, "config", "create-c
 const uri = needDeployed(deployment, "metadataUri", "upload-metadata");
 const name = need<string>(config, "token.name");
 const symbol = need<string>(config, "token.symbol");
-const bagPercent = needNumber(config, "devBag.percentOfSupply");
+// the dev bag is set one of two ways: a fixed amount of SOL to spend, or a share of supply to end up with
+const buySol = typeof config.devBag?.buySol === "number" ? (config.devBag.buySol as number) : null;
+const wantPercent = buySol === null ? needNumber(config, "devBag.percentOfSupply") : null;
 const slippageBps = needNumber(config, "devBag.slippageBps");
 
 const mint = loadKeypair(`mint-${args.cluster}.json`);
@@ -48,17 +50,21 @@ if (await connection.getAccountInfo(mint.publicKey)) {
   throw new Error(`${mint.publicKey.toBase58()} already exists on ${args.cluster}. This mint key has been used.`);
 }
 
-// the dev bag: a share of total supply, bought at the minimum fee because it is the first swap
+// the dev bag, bought at the minimum fee because it is the first swap
 const decimals = poolConfig.tokenDecimal;
 const supply = poolConfig.preMigrationTokenSupply;
-const bagTokens = supply.mul(new BN(Math.round(bagPercent * 10_000))).div(new BN(1_000_000));
-const quote = client.pool.getQuoteFromOutputAmount({
+const first = {
   config: poolConfig,
   swapBaseForQuote: false,
-  amountOut: bagTokens,
   eligibleForFirstSwapWithMinFee: Boolean(poolConfig.enableFirstSwapWithMinFee),
   currentPoint: await getCurrentPoint(connection, poolConfig.activationType),
-});
+};
+const quote =
+  buySol !== null
+    ? client.pool.getQuoteFromInputAmount({ ...first, amountIn: new BN(Math.round(buySol * LAMPORTS_PER_SOL)) })
+    : client.pool.getQuoteFromOutputAmount({ ...first, amountOut: supply.mul(new BN(Math.round(wantPercent! * 10_000))).div(new BN(1_000_000)) });
+const bagTokens = quote.outputAmount;
+const bagPercent = bagTokens.muln(1_000_000).div(supply).toNumber() / 10_000;
 const buyAmount = quote.includedFeeInputAmount;
 const minimumAmountOut = bagTokens.mul(new BN(10_000 - slippageBps)).div(new BN(10_000));
 const feePaid = quote.tradingFee.add(quote.protocolFee);
@@ -82,7 +88,7 @@ const result = await sendTx({
     ["config", configAddress.toBase58()],
     ["pool", pool.toBase58()],
     ["creator / buyer", `${dev.publicKey.toBase58()} (DEV)`],
-    ["dev bag", `${bagPercent}% of supply = ${tokens(bagTokens, decimals)} ${symbol}`],
+    ["dev bag", `${tokens(bagTokens, decimals)} ${symbol} = ${bagPercent.toFixed(2)}% of supply`],
     ["SOL spent", `${sol(buyAmount)} SOL (includes ${sol(feePaid)} SOL fee at the minimum rate)`],
     ["minimum out", `${tokens(minimumAmountOut, decimals)} ${symbol} (${slippageBps / 100}% slippage)`],
     ["DEV balance", `${balance / LAMPORTS_PER_SOL} SOL`],

@@ -51,6 +51,7 @@ const LEDGER_ERRORS: Record<number, string> = {
   0x6e01: "The Solana app is not open on the Ledger.",
   0x6808: "Blind signing is off. In the Solana app: Settings → Allow blind signing → On.",
   0x6985: "Rejected on the Ledger. Nothing was signed.",
+  0x6901: "The Ledger is busy with another prompt. Finish or reject it on the device, then run this again.",
 };
 
 function explain(error: any): Error {

@@ -1,4 +1,15 @@
 {
   "cluster": "devnet",
-  "metadataUri": "https://aloof.site/token.json"
+  "metadataUri": "https://aloof.site/token.json",
+  "fees": "GoPyJRoSTSAFbE48kxwX4CJnihSi84e8c7ieGhsM3b8a",
+  "dev": "3UqN1KNgW2y3QmnYbhr6QQ6RNH8KanTQrDDxEddJC8Pf",
+  "config": "88Gt9mH2es1T5etfCxh9Yb5NqPCRWVZ1byR8jXtCHq4h",
+  "configTx": "3dFg2KTBaCoKvrUSKpB8qxrVZ1EwVLf1E3Vrvw49Aq6DHSgU8tRjDV8TbFfw3q2RTZyHjQ9UyMKgQWE6ACXVdd8A",
+  "migrationQuoteThresholdSol": "1",
+  "ca": "2YQaTSSoEgzMDQMyk7KkqBDwBLXHZ3Rpzpm7peAifoof",
+  "pool": "MChNgmty5FwiqJG1wq1MXVnFNBcmhxs71GEqXJfXQJL",
+  "devBagTokens": "20000000.720488",
+  "devBagPercent": 2,
+  "launchTx": "2byzG47fDsFa1dpLSKNAxL9GLRhFfweMSYG45WEg6NSqfuxidUyoL3qC7SificcJoYgSJkt9QN6NmWE7VvXoRDfM",
+  "launchedAt": "1796136146"
 }
