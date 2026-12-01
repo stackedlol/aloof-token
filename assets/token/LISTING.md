@@ -1,6 +1,6 @@
 # Listing pack
 
-Everything the listings ask for. Not minted yet: the contract address is filled in at mint.
+Everything the listings ask for. Not minted yet. The contract address is already fixed (the mint key is ground); the token exists once the pool is created.
 
 ## Files
 
@@ -21,7 +21,7 @@ Everything the listings ask for. Not minted yet: the contract address is filled 
 | Symbol | ALOOF (written $ALOOF) |
 | Chain | Solana |
 | Decimals | 6 |
-| Contract | filled in at mint |
+| Contract | `5fMpPDbYWpXZfVAi4u9oeYPWey7FsCUpxMxbnFLALoof` |
 | Total and max supply | 1,000,000,000 (fixed: mint authority none) |
 | Pool | Meteora Dynamic Bonding Curve, SOL/ALOOF, then Meteora DAMM v2 after graduation |
 | Liquidity | 100% of the LP permanently locked after graduation |
@@ -47,13 +47,13 @@ Longer (for a description box):
 
 Paid, about $299 at last check: confirm the price and the image sizes on the order form itself.
 
-1. **Before mint:** grind the mint key (`npm run grind-mint -- --cluster mainnet`). Its address is the contract
-   address. Then email support@dexscreener.com:
+1. **Before mint:** the mint key is ground; its address is the contract
+   address above. Then email support@dexscreener.com:
 
    > Subject: Enhanced Token Info for a token before its pair exists
    >
    > Hi, we are launching a Solana token on Meteora (Dynamic Bonding Curve). The mint address is already fixed:
-   > `<CA>`. Can we order Enhanced Token Info for this address before the pool is created, so the logo and links
+   > `5fMpPDbYWpXZfVAi4u9oeYPWey7FsCUpxMxbnFLALoof`. Can we order Enhanced Token Info for this address before the pool is created, so the logo and links
    > are live from the first trade? If not, how soon after the first trade can it be approved? Thanks.
 
 2. **If they take it early:** order at https://marketplace.dexscreener.com/product/token-info with the chain
