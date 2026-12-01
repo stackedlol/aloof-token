@@ -6,7 +6,7 @@
     "symbol": "ALOOF",
     "description": "ALOOF. A study by ATTENTION.",
     "image": "assets/aloof.png",
-    "_image": "the logo: token and collection image. Andrew supplies it. On devnet --art-dir club/placeholder brings a stand-in.",
+    "_image": "the ALOOF logo (basecat v3: white cat, straight edges, blue square). Source: assets/aloof.svg. Token and collection image.",
     "decimals": 6,
     "totalSupply": "TODO(andrew)",
     "_totalSupply": "proposed 1000000000, fixed",

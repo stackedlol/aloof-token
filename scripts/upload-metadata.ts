@@ -34,7 +34,7 @@ const numbers = Array.from({ length: size }, (_, i) => itemNumber(i, size));
 // what is on disk. club/art/ holds the real cats; --art-dir club/placeholder is the devnet stand-in.
 const art = String(args.flags["art-dir"] ?? "club/art").replace(/\/$/, "");
 if (args.cluster === "mainnet" && art.includes("placeholder")) throw new Error("Mainnet does not publish placeholder art.");
-const logo = existsSync(`${art}/aloof.png`) ? `${art}/aloof.png` : need<string>(config, "token.image");
+const logo = need<string>(config, "token.image"); // the ALOOF logo: token and collection image
 if (!existsSync(logo)) throw new Error(`${logo} is missing: the token and collection image.`);
 const missing = numbers.filter((n) => !existsSync(`${art}/${n}.png`));
 if (missing.length) throw new Error(`${art} is missing ${missing.length} of ${size} PNGs (first: ${missing[0]}.png). Names are ${numbers[0]}.png … ${numbers[size - 1]}.png.`);

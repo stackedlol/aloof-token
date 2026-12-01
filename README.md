@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/aloof.png" alt="aloof" width="160"></p>
+
 <p align="center"><b>$ALOOF</b> · a memecoin study by ATTENTION · Solana · <a href="https://aloof.site">aloof.site</a></p>
 
 **Not minted yet.** Everything below is the plan as code. Each mainnet transaction is signed on a Ledger.

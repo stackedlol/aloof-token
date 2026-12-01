@@ -1,6 +1,6 @@
 /**
  * Devnet only: stand-in art so the rehearsal can run before Andrew supplies the real cats. Writes 100 plain
- * pixel cats and a logo to club/placeholder/ (gitignored). club/art/ is for the real cats only.
+ * pixel cats to club/placeholder/ (gitignored). club/art/ is for the real cats only.
  *
  *   npm run placeholder-art
  *   npm run upload-metadata -- --art-dir club/placeholder --host site --site-dir ../aloof
@@ -79,10 +79,6 @@ for (let i = 0; i < size; i++) {
   if (existsSync(file)) continue;
   // every cat its own background; nothing here is a trait or a rank
   writeFileSync(file, png(hsl((i * 360) / size, 0.28, 0.2), [245, 245, 242]));
-  written++;
-}
-if (!existsSync("club/placeholder/aloof.png")) {
-  writeFileSync("club/placeholder/aloof.png", png([10, 10, 10], [245, 245, 242]));
   written++;
 }
 console.log(`  wrote ${written} placeholder files (existing files were left alone). The real cats go in club/art/; mainnet never reads club/placeholder/.`);
