@@ -385,5 +385,14 @@ async function sendUntilConfirmed(connection: Connection, raw: Buffer, signature
   }
 }
 
-/** Instructions of an SDK-built transaction, for sendTx's build(). */
-export const instructionsOf = (tx: Transaction): TransactionInstruction[] => tx.instructions;
+/**
+ * Sign one transaction, legacy or versioned, with one signer: serialize the message, sign it (on the device for
+ * a Ledger signer), attach the signature for that public key. sendTx is the full path; this is the single step.
+ */
+export async function signTransaction<T extends Transaction | VersionedTransaction>(tx: T, signer: TxSigner): Promise<T> {
+  const message = tx instanceof VersionedTransaction ? tx.message.serialize() : tx.serializeMessage();
+  const signature = await signer.signMessage(message);
+  if (tx instanceof VersionedTransaction) tx.addSignature(signer.publicKey, signature);
+  else tx.addSignature(signer.publicKey, Buffer.from(signature));
+  return tx;
+}
