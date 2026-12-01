@@ -1,0 +1,14 @@
+# keys never go in git. keys/ holds the throwaway mint key and devnet-only test wallets.
+keys/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# devnet stand-in art (npm run placeholder-art). The real cats live in club/art/.
+club/placeholder/
+# the devnet rehearsal's local trade log
+rehearsal-trades.csv

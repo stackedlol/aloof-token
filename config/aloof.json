@@ -1,0 +1,94 @@
+{
+  "_readme": "Every launch and club setting, in plain text. A value of \"TODO(andrew)\" is open: mainnet scripts refuse to run until it is filled in. The \"devnet\" block at the bottom overrides values for the rehearsal only and is never read on mainnet.",
+
+  "token": {
+    "name": "ALOOF",
+    "symbol": "ALOOF",
+    "description": "ALOOF. A study by ATTENTION.",
+    "image": "assets/aloof.png",
+    "_image": "the logo: token and collection image. Andrew supplies it. On devnet --art-dir club/placeholder brings a stand-in.",
+    "decimals": 6,
+    "totalSupply": "TODO(andrew)",
+    "_totalSupply": "proposed 1000000000, fixed",
+    "type": "spl",
+    "updateAuthority": "immutable"
+  },
+
+  "fees": {
+    "mode": "exponential",
+    "startingFeeBps": 5000,
+    "endingFeeBps": 100,
+    "decaySeconds": "TODO(andrew)",
+    "_decaySeconds": "proposed 900. $HAJ's 90 s was too short.",
+    "periods": 90,
+    "_periods": "steps in the decay. 90 steps over 900 s = the fee drops every 10 s.",
+    "dynamicFee": true,
+    "collectFeeMode": "quote",
+    "_collectFeeMode": "quote = fees are taken in SOL only, so FEES never holds ALOOF it would have to sell. The brief did not set this; confirm.",
+    "creatorTradingFeePercent": 0,
+    "poolCreationFeeSol": 0,
+    "firstSwapAtMinFee": true
+  },
+
+  "curve": {
+    "initialMarketCapSol": "TODO(andrew)",
+    "migrationMarketCapSol": "TODO(andrew)",
+    "_note": "Market caps are in SOL, not dollars. The SOL raised before graduation (the migration quote threshold) follows from these two numbers and the supply; create-config prints it before signing. It is not a third free choice."
+  },
+
+  "migration": {
+    "target": "dammV2",
+    "feePercent": 0,
+    "creatorFeePercent": 0,
+    "pool": {
+      "feeBps": 100,
+      "collectFeeMode": "quote",
+      "dynamicFee": true,
+      "_note": "The graduated pool: 1% fee. collectFeeMode and dynamicFee were not set in the brief; confirm."
+    },
+    "lp": {
+      "partnerPermanentLockedPercent": 100,
+      "partnerPercent": 0,
+      "creatorPermanentLockedPercent": 0,
+      "creatorPercent": 0
+    }
+  },
+
+  "devBag": {
+    "percentOfSupply": "TODO(andrew)",
+    "slippageBps": 100
+  },
+
+  "club": {
+    "name": "ALOOF Club",
+    "symbol": "ALOOFC",
+    "size": 100,
+    "itemPrefix": "ALOOF #",
+    "payment": "TODO(andrew)",
+    "_payment": "\"burn\" (ALOOF spent on a cat is destroyed) or \"pay\" (it goes to FEES).",
+    "priceAloof": "TODO(andrew)",
+    "mintLimit": 1,
+    "sequential": false
+  },
+
+  "site": {
+    "url": "https://aloof.site",
+    "tagline": "TODO(andrew)",
+    "hypothesis": "TODO(andrew)"
+  },
+
+  "tx": {
+    "priorityMicroLamports": 100000,
+    "_priorityMicroLamports": "priority fee per compute unit on mainnet. Devnet uses 0."
+  },
+
+  "devnet": {
+    "_readme": "Rehearsal values only. Small numbers so the curve can be pushed past the threshold with faucet SOL.",
+    "token": { "totalSupply": 1000000000 },
+    "fees": { "decaySeconds": 900 },
+    "curve": { "initialMarketCapSol": 0.75, "migrationMarketCapSol": 3 },
+    "devBag": { "percentOfSupply": 2 },
+    "club": { "payment": "burn", "priceAloof": 1000 },
+    "site": { "tagline": "devnet rehearsal", "hypothesis": "devnet rehearsal" }
+  }
+}

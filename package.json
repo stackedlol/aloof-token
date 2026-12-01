@@ -1,0 +1,57 @@
+{
+  "name": "aloof-token",
+  "version": "0.1.0",
+  "description": "$ALOOF: launch, fees and club scripts. Solana, Meteora DBC, every mainnet transaction signed on a Ledger.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "addresses": "tsx scripts/addresses.ts",
+    "grind-mint": "tsx scripts/grind-mint.ts",
+    "upload-metadata": "tsx scripts/upload-metadata.ts",
+    "create-config": "tsx scripts/create-config.ts",
+    "launch": "tsx scripts/launch.ts",
+    "trade": "tsx scripts/trade.ts",
+    "claim-fees": "tsx scripts/claim-fees.ts",
+    "migrate": "tsx scripts/migrate.ts",
+    "status": "tsx scripts/status.ts",
+    "check-immutable": "tsx scripts/check-immutable.ts",
+    "placeholder-art": "tsx scripts/placeholder-art.ts",
+    "club-collection": "tsx scripts/club-collection.ts",
+    "club-candy-machine": "tsx scripts/club-candy-machine.ts",
+    "club-insert": "tsx scripts/club-insert.ts",
+    "club-price": "tsx scripts/club-price.ts"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@ledgerhq/hw-app-solana": "7.13.0",
+    "@ledgerhq/hw-transport-node-hid": "6.33.5",
+    "@metaplex-foundation/mpl-core": "1.10.0",
+    "@metaplex-foundation/mpl-core-candy-machine": "0.3.0",
+    "@metaplex-foundation/umi": "1.6.0",
+    "@metaplex-foundation/umi-bundle-defaults": "1.6.0",
+    "@metaplex-foundation/umi-uploader-irys": "1.6.0",
+    "@metaplex-foundation/umi-web3js-adapters": "1.6.0",
+    "@meteora-ag/cp-amm-sdk": "1.5.1",
+    "@meteora-ag/dynamic-bonding-curve-sdk": "2.0.1",
+    "@solana/spl-token": "0.4.15",
+    "@solana/web3.js": "1.99.0",
+    "bn.js": "5.2.5",
+    "bs58": "6.0.0",
+    "decimal.js": "10.6.0"
+  },
+  "devDependencies": {
+    "@types/bn.js": "5.2.0",
+    "@types/node": "24.19.4",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  },
+  "allowScripts": {
+    "node-hid@2.1.2": true,
+    "usb@2.9.0": true,
+    "esbuild@0.28.2": true
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}
