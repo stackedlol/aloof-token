@@ -72,7 +72,9 @@ claim fees           FEES claims trading fees, before and after graduation.
 100 cats           Metaplex Core assets, sold by a Core Candy Machine. 100, never more.
 numbers            001 to 102, without 033 and 073. Those two were bought on the testnet as tests
                    and are not sold; 101 and 102 take their places.
-one price          the same for all 100, in ALOOF. Set after launch.
+one price          1,000,000 ALOOF, the same for all 100. Open since Dec 2, 2026.
+collection         FcCifGMy2MvKg3TYhiiDafRoJpyEqqys52XKN1Zmbrch
+candy machine      HFAX4uXB17SCP2ugpw28YsbF6KNaX2eo5eNJo3kLGwds
 no rarity          every cat is its own art. No traits, no tiers, no ranks in the metadata.
 which cat          the Candy Machine hands out the next one at random. No picking.
 one per wallet     mint limit 1.

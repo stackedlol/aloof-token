@@ -11,5 +11,19 @@
   "metadataUri": "https://aloof.site/token.json",
   "configTx": "3LFePMx5eKXqyYoLYPUwhm8nzkCSk9YdV938kaX2EhXijsraNbgCWqUoMZWDq39M31p3hkH19kRGhB9LMNB67isj",
   "migrationQuoteThresholdSol": "85.994066487",
-  "devBagPercent": 4.3925
+  "devBagPercent": 4.3925,
+  "club": {
+    "collection": "FcCifGMy2MvKg3TYhiiDafRoJpyEqqys52XKN1Zmbrch",
+    "collectionTx": "o1XX9DEe81T1RshoCWQo2fjj7JhrevRbztBL4eLcB9QxRH25N4CiikgyY1caxtR7UqHXgBVFQyxmeBGQi1v7gLz",
+    "candyMachine": "HFAX4uXB17SCP2ugpw28YsbF6KNaX2eo5eNJo3kLGwds",
+    "candyGuard": "39MPuSmz8WfBLVtQQ9X9jJBu4qAXZDuFc6RuKNvEe6WX",
+    "payment": "burn",
+    "priceAloof": 1000000,
+    "destinationAta": null,
+    "size": 100,
+    "mintLimitId": 1,
+    "open": true,
+    "candyMachineTx": "4Jx4pqrMuxYFRhvk6MvqJFKsDvxu2JUy1k1zoiNFprAw9jobE1CWEYjVvJiiJGz5SZPmi5sqasDWHLXfNV4gLp8K",
+    "priceTx": "26Y3tJDeTNq5MZEXzpUYbmAodk581h6EhBwS12tk2nTpTBDCdsCqcRqKCgzwapbTokK7wqMgWnCKY8u44zDddkuK"
+  }
 }

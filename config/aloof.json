@@ -71,7 +71,7 @@
     "itemPrefix": "ALOOF #",
     "payment": "burn",
     "_payment": "\"burn\" (ALOOF spent on a cat is destroyed) or \"pay\" (it goes to FEES).",
-    "priceAloof": 250000,
+    "priceAloof": 1000000,
     "_priceAloof": "250,000 ALOOF per cat = 2.5% of supply burned if all 100 sell. A proposal: set for real after launch with club-price, once the market price is known.",
     "mintLimit": 1,
     "sequential": false
