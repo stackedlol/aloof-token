@@ -57,7 +57,7 @@
 
   "devBag": {
     "_readme": "Set one. buySol: spend this much SOL on the first buy and take whatever share that is. percentOfSupply: end up with this share and pay whatever SOL that costs. buySol wins when it is a number.",
-    "buySol": null,
+    "buySol": 1.3875,
     "percentOfSupply": "TODO(andrew)",
     "slippageBps": 100
   },

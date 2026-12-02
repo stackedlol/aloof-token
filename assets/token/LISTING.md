@@ -1,6 +1,6 @@
 # Listing pack
 
-Everything the listings ask for. Not minted yet. The contract address is already fixed (the mint key is ground); the token exists once the pool is created.
+Everything the listings ask for. ALOOF went live on Solana on Dec 2, 2026.
 
 ## Files
 
@@ -23,7 +23,7 @@ Everything the listings ask for. Not minted yet. The contract address is already
 | Decimals | 6 |
 | Contract | `5fMpPDbYWpXZfVAi4u9oeYPWey7FsCUpxMxbnFLALoof` |
 | Total and max supply | 1,000,000,000 (fixed: mint authority none) |
-| Pool | Meteora Dynamic Bonding Curve, SOL/ALOOF, then Meteora DAMM v2 after graduation |
+| Pool | `EWnbeZpZVQ9o6uKFHW8tL6qzQnNzJN5C8gXLGgNgVnox` · Meteora Dynamic Bonding Curve, SOL/ALOOF, then Meteora DAMM v2 after graduation |
 | Liquidity | 100% of the LP permanently locked after graduation |
 | Website | https://aloof.site |
 | Tokenomics | https://aloof.site/tokenomics |

@@ -2,26 +2,28 @@
 
 <p align="center"><b>$ALOOF</b> · a memecoin study by ATTENTION · Solana · <a href="https://aloof.site">aloof.site</a></p>
 
-**Not minted yet.** Everything below is the plan as code. Each mainnet transaction is signed on a Ledger.
+**Live on Solana since Dec 2, 2026.** Every mainnet transaction is signed on a Ledger.
 
 **The address**
 
 ```
-$ALOOF   filled in at mint
-pool     filled in at mint      Meteora Dynamic Bonding Curve, SOL/$ALOOF
-config   filled in at mint      the launch rules, one account, read by anyone
-FEES     filled in at mint      Ledger account 0 · claims fees, owns the club
-DEV      filled in at mint      Ledger account 1 · creates the pool, holds the dev bag
+$ALOOF   5fMpPDbYWpXZfVAi4u9oeYPWey7FsCUpxMxbnFLALoof
+pool     EWnbeZpZVQ9o6uKFHW8tL6qzQnNzJN5C8gXLGgNgVnox   Meteora Dynamic Bonding Curve, SOL/$ALOOF
+config   GH8yTm4XcMvGaSVadoiHoJwjYtmdNFjRXx6aVFhhhXqN   the launch rules, one account, read by anyone
+FEES     GoPyJRoSTSAFbE48kxwX4CJnihSi84e8c7ieGhsM3b8a   Ledger account 0 · claims fees, owns the club
+DEV      3UqN1KNgW2y3QmnYbhr6QQ6RNH8KanTQrDDxEddJC8Pf   Ledger account 1 · created the pool, holds the dev bag
 ```
 
-Only that address is ALOOF. Anything else is a copy. [all addresses](deployments/solana.json)
+Only that address is ALOOF. Anything else is a copy. [all addresses](deployments/solana.json) ·
+[launch transaction](https://solscan.io/tx/4xmX8BUiivC3Hos4t9U55c4W7vb8hC7ceVDQmEZHg8qVSv2jS1EUjSPLfhzicLsXkdKAnWsLsS5kR3u918BuN7WT)
 
 **Where every token is**
 
 ```
 1,000,000,000 ALOOF   minted once, by Meteora's program, when the pool is created
 
-  dev bag     TODO(andrew)%   bought by DEV in the launch transaction, the first trade, at the 1% fee
+  dev bag     4.39%           43,925,604.76 ALOOF, bought by DEV for 1.3875 SOL in the launch transaction,
+                              the first trade, at the 1% fee
   curve       the rest        for sale on the bonding curve, from the starting market cap up
   burned      0               ALOOF spent on a club cat is destroyed (if the club runs in burn mode)
   after graduation            the curve's SOL and remaining ALOOF move to a Meteora DAMM v2 pool;

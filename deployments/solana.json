@@ -1,12 +1,15 @@
 {
   "cluster": "mainnet",
-  "ca": "",
-  "pool": "",
-  "config": "",
-  "fees": "",
-  "dev": "",
-  "devBagTokens": "",
-  "launchTx": "",
-  "launchedAt": "",
-  "metadataUri": "https://aloof.site/token.json"
+  "ca": "5fMpPDbYWpXZfVAi4u9oeYPWey7FsCUpxMxbnFLALoof",
+  "pool": "EWnbeZpZVQ9o6uKFHW8tL6qzQnNzJN5C8gXLGgNgVnox",
+  "config": "GH8yTm4XcMvGaSVadoiHoJwjYtmdNFjRXx6aVFhhhXqN",
+  "fees": "GoPyJRoSTSAFbE48kxwX4CJnihSi84e8c7ieGhsM3b8a",
+  "dev": "3UqN1KNgW2y3QmnYbhr6QQ6RNH8KanTQrDDxEddJC8Pf",
+  "devBagTokens": "43925604.760558",
+  "launchTx": "4xmX8BUiivC3Hos4t9U55c4W7vb8hC7ceVDQmEZHg8qVSv2jS1EUjSPLfhzicLsXkdKAnWsLsS5kR3u918BuN7WT",
+  "launchedAt": "1796227643",
+  "metadataUri": "https://aloof.site/token.json",
+  "configTx": "3LFePMx5eKXqyYoLYPUwhm8nzkCSk9YdV938kaX2EhXijsraNbgCWqUoMZWDq39M31p3hkH19kRGhB9LMNB67isj",
+  "migrationQuoteThresholdSol": "85.994066487",
+  "devBagPercent": 4.3925
 }
