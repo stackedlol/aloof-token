@@ -5,7 +5,7 @@
  *   npm run move -- --cluster mainnet --from-path "44'/501'/1'" --to-path "44'/501'/0'/0'" --all
  *   npm run move -- --cluster mainnet --from-path "44'/501'/0'/0'" --to-path "44'/501'/1'" --amount 1.43
  *
- * --all sends the whole balance less a small allowance for the network fee.
+ * --all sends the balance less 0.0011 SOL: the network fee, and the minimum an account may be left holding.
  */
 import { LAMPORTS_PER_SOL, SystemProgram } from "@solana/web3.js";
 import { cli, confirmMainnet, loadConfig } from "../src/config.js";
@@ -25,7 +25,9 @@ const from = await ledger.signer("SOURCE", fromPath);
 const to = await ledger.getAddress(toPath);
 const sol = (lamports: number) => lamports / LAMPORTS_PER_SOL;
 const before = await connection.getBalance(from.publicKey);
-const FEE_ALLOWANCE = 20_000; // lamports: the base fee and the priority fee of one small transaction
+// lamports left behind. An account may hold nothing or at least the rent-exempt minimum (890,880), never a
+// sliver between, and the fee comes out of it too: so 0.0011 SOL stays.
+const FEE_ALLOWANCE = 1_100_000;
 const lamports = args.flags.all ? before - FEE_ALLOWANCE : Math.round(Number(args.flags.amount) * LAMPORTS_PER_SOL);
 if (!(lamports > 0) || lamports + 5_000 > before) throw new Error(`The source holds ${sol(before)} SOL; that does not cover ${sol(lamports)} SOL plus the fee.`);
 
