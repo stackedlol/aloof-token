@@ -12,6 +12,7 @@
     "trade": "tsx scripts/trade.ts",
     "club-buy": "tsx scripts/club-buy.ts",
     "fund": "tsx scripts/fund.ts",
+    "move": "tsx scripts/move.ts",
     "claim-fees": "tsx scripts/claim-fees.ts",
     "migrate": "tsx scripts/migrate.ts",
     "status": "tsx scripts/status.ts",
