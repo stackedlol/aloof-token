@@ -94,7 +94,6 @@
     "fees": { "decaySeconds": 900 },
     "curve": { "initialMarketCapSol": 0.75, "migrationMarketCapSol": 3 },
     "devBag": { "percentOfSupply": 2 },
-    "club": { "payment": "burn", "priceAloof": 1000 },
-    "site": { "tagline": "devnet rehearsal", "hypothesis": "devnet rehearsal" }
+    "club": { "payment": "burn", "priceAloof": 1000 }
   }
 }
