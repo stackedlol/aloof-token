@@ -1,0 +1,409 @@
+{
+  "host": "site",
+  "artDir": "club/art",
+  "collectionUri": "https://aloof.site/club/collection.json",
+  "prefixName": "ALOOF #",
+  "prefixUri": "https://aloof.site/club/",
+  "items": [
+    {
+      "name": "001",
+      "uri": "001.json"
+    },
+    {
+      "name": "002",
+      "uri": "002.json"
+    },
+    {
+      "name": "003",
+      "uri": "003.json"
+    },
+    {
+      "name": "004",
+      "uri": "004.json"
+    },
+    {
+      "name": "005",
+      "uri": "005.json"
+    },
+    {
+      "name": "006",
+      "uri": "006.json"
+    },
+    {
+      "name": "007",
+      "uri": "007.json"
+    },
+    {
+      "name": "008",
+      "uri": "008.json"
+    },
+    {
+      "name": "009",
+      "uri": "009.json"
+    },
+    {
+      "name": "010",
+      "uri": "010.json"
+    },
+    {
+      "name": "011",
+      "uri": "011.json"
+    },
+    {
+      "name": "012",
+      "uri": "012.json"
+    },
+    {
+      "name": "013",
+      "uri": "013.json"
+    },
+    {
+      "name": "014",
+      "uri": "014.json"
+    },
+    {
+      "name": "015",
+      "uri": "015.json"
+    },
+    {
+      "name": "016",
+      "uri": "016.json"
+    },
+    {
+      "name": "017",
+      "uri": "017.json"
+    },
+    {
+      "name": "018",
+      "uri": "018.json"
+    },
+    {
+      "name": "019",
+      "uri": "019.json"
+    },
+    {
+      "name": "020",
+      "uri": "020.json"
+    },
+    {
+      "name": "021",
+      "uri": "021.json"
+    },
+    {
+      "name": "022",
+      "uri": "022.json"
+    },
+    {
+      "name": "023",
+      "uri": "023.json"
+    },
+    {
+      "name": "024",
+      "uri": "024.json"
+    },
+    {
+      "name": "025",
+      "uri": "025.json"
+    },
+    {
+      "name": "026",
+      "uri": "026.json"
+    },
+    {
+      "name": "027",
+      "uri": "027.json"
+    },
+    {
+      "name": "028",
+      "uri": "028.json"
+    },
+    {
+      "name": "029",
+      "uri": "029.json"
+    },
+    {
+      "name": "030",
+      "uri": "030.json"
+    },
+    {
+      "name": "031",
+      "uri": "031.json"
+    },
+    {
+      "name": "032",
+      "uri": "032.json"
+    },
+    {
+      "name": "034",
+      "uri": "034.json"
+    },
+    {
+      "name": "035",
+      "uri": "035.json"
+    },
+    {
+      "name": "036",
+      "uri": "036.json"
+    },
+    {
+      "name": "037",
+      "uri": "037.json"
+    },
+    {
+      "name": "038",
+      "uri": "038.json"
+    },
+    {
+      "name": "039",
+      "uri": "039.json"
+    },
+    {
+      "name": "040",
+      "uri": "040.json"
+    },
+    {
+      "name": "041",
+      "uri": "041.json"
+    },
+    {
+      "name": "042",
+      "uri": "042.json"
+    },
+    {
+      "name": "043",
+      "uri": "043.json"
+    },
+    {
+      "name": "044",
+      "uri": "044.json"
+    },
+    {
+      "name": "045",
+      "uri": "045.json"
+    },
+    {
+      "name": "046",
+      "uri": "046.json"
+    },
+    {
+      "name": "047",
+      "uri": "047.json"
+    },
+    {
+      "name": "048",
+      "uri": "048.json"
+    },
+    {
+      "name": "049",
+      "uri": "049.json"
+    },
+    {
+      "name": "050",
+      "uri": "050.json"
+    },
+    {
+      "name": "051",
+      "uri": "051.json"
+    },
+    {
+      "name": "052",
+      "uri": "052.json"
+    },
+    {
+      "name": "053",
+      "uri": "053.json"
+    },
+    {
+      "name": "054",
+      "uri": "054.json"
+    },
+    {
+      "name": "055",
+      "uri": "055.json"
+    },
+    {
+      "name": "056",
+      "uri": "056.json"
+    },
+    {
+      "name": "057",
+      "uri": "057.json"
+    },
+    {
+      "name": "058",
+      "uri": "058.json"
+    },
+    {
+      "name": "059",
+      "uri": "059.json"
+    },
+    {
+      "name": "060",
+      "uri": "060.json"
+    },
+    {
+      "name": "061",
+      "uri": "061.json"
+    },
+    {
+      "name": "062",
+      "uri": "062.json"
+    },
+    {
+      "name": "063",
+      "uri": "063.json"
+    },
+    {
+      "name": "064",
+      "uri": "064.json"
+    },
+    {
+      "name": "065",
+      "uri": "065.json"
+    },
+    {
+      "name": "066",
+      "uri": "066.json"
+    },
+    {
+      "name": "067",
+      "uri": "067.json"
+    },
+    {
+      "name": "068",
+      "uri": "068.json"
+    },
+    {
+      "name": "069",
+      "uri": "069.json"
+    },
+    {
+      "name": "070",
+      "uri": "070.json"
+    },
+    {
+      "name": "071",
+      "uri": "071.json"
+    },
+    {
+      "name": "072",
+      "uri": "072.json"
+    },
+    {
+      "name": "074",
+      "uri": "074.json"
+    },
+    {
+      "name": "075",
+      "uri": "075.json"
+    },
+    {
+      "name": "076",
+      "uri": "076.json"
+    },
+    {
+      "name": "077",
+      "uri": "077.json"
+    },
+    {
+      "name": "078",
+      "uri": "078.json"
+    },
+    {
+      "name": "079",
+      "uri": "079.json"
+    },
+    {
+      "name": "080",
+      "uri": "080.json"
+    },
+    {
+      "name": "081",
+      "uri": "081.json"
+    },
+    {
+      "name": "082",
+      "uri": "082.json"
+    },
+    {
+      "name": "083",
+      "uri": "083.json"
+    },
+    {
+      "name": "084",
+      "uri": "084.json"
+    },
+    {
+      "name": "085",
+      "uri": "085.json"
+    },
+    {
+      "name": "086",
+      "uri": "086.json"
+    },
+    {
+      "name": "087",
+      "uri": "087.json"
+    },
+    {
+      "name": "088",
+      "uri": "088.json"
+    },
+    {
+      "name": "089",
+      "uri": "089.json"
+    },
+    {
+      "name": "090",
+      "uri": "090.json"
+    },
+    {
+      "name": "091",
+      "uri": "091.json"
+    },
+    {
+      "name": "092",
+      "uri": "092.json"
+    },
+    {
+      "name": "093",
+      "uri": "093.json"
+    },
+    {
+      "name": "094",
+      "uri": "094.json"
+    },
+    {
+      "name": "095",
+      "uri": "095.json"
+    },
+    {
+      "name": "096",
+      "uri": "096.json"
+    },
+    {
+      "name": "097",
+      "uri": "097.json"
+    },
+    {
+      "name": "098",
+      "uri": "098.json"
+    },
+    {
+      "name": "099",
+      "uri": "099.json"
+    },
+    {
+      "name": "100",
+      "uri": "100.json"
+    },
+    {
+      "name": "101",
+      "uri": "101.json"
+    },
+    {
+      "name": "102",
+      "uri": "102.json"
+    }
+  ]
+}

@@ -7,5 +7,6 @@
   "dev": "",
   "devBagTokens": "",
   "launchTx": "",
-  "launchedAt": ""
+  "launchedAt": "",
+  "metadataUri": "https://aloof.site/token.json"
 }
